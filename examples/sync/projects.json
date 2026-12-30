@@ -1,0 +1,18 @@
+{
+  "projects": [
+    {
+      "name": "guide",
+      "source": "examples/sync/guide/en",
+      "target": "examples/sync/guide/zh-CN",
+      "from": "en",
+      "to": "zh"
+    },
+    {
+      "name": "sdk",
+      "source": "examples/sync/sdk/zh-CN",
+      "target": "examples/sync/sdk/en",
+      "from": "zh",
+      "to": "en"
+    }
+  ]
+}

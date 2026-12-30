@@ -1,0 +1,55 @@
+{
+  "schema": "docpair-sync-snapshot/v1",
+  "projects": [
+    {
+      "name": "guide",
+      "source": "examples/sync/guide/en",
+      "target": "examples/sync/guide/zh-CN",
+      "sourceLang": "en",
+      "targetLang": "zh",
+      "mode": "directory",
+      "files": [
+        {
+          "file": "quick.md",
+          "sourceHash": "c2353a998d40759b989c02d65b5763c11be212661f15c19d82434ed6b8ae96c2",
+          "targetHash": "17ad4c2fa21516c98f054dda328621a2bb23b83e2de190f0cd2de8e702180d2d"
+        },
+        {
+          "file": "start.md",
+          "sourceHash": "cadde711cef10d7c7df7e08dd3713bd05193629649041e97b5d21dce8b86d7eb",
+          "targetHash": "91af7b6f181b0a24e3056fc14f3311970835823e6b98525c9e6645de221ae64a"
+        }
+      ]
+    },
+    {
+      "name": "sdk",
+      "source": "examples/sync/sdk/zh-CN",
+      "target": "examples/sync/sdk/en",
+      "sourceLang": "zh",
+      "targetLang": "en",
+      "mode": "directory",
+      "files": [
+        {
+          "file": "deleted.md",
+          "sourceHash": "5cfb6258acd5a8f7df1f3dc715b20052f844ee860885b1668985d8ef21e51286",
+          "targetHash": "4c712c68010c3070e7d960ff4a0c923079258458c49291ecf13168b30618a95b"
+        },
+        {
+          "file": "old.md",
+          "sourceHash": "981162515df6dc62b8c7f8d0aa9cecceee6c6f0474f0fbf8f977ae1c0f217975",
+          "targetHash": "2f87023af214de7832a375cf5eb0eff50f9abadad69245860c1dc1493806f22f"
+        },
+        {
+          "file": "preview.md",
+          "sourceHash": "0e71b235c0a78b17591405563ebc83d9b07ab3dfd080c77773fe915b80417641",
+          "targetHash": "fe6abcdccf412be94a407ca6f51f39435e415604c1a578f7a76acc635ed1cea5"
+        },
+        {
+          "file": "usage.md",
+          "sourceHash": "b0889bf30a2a332da94c970bebae1a37430a9d04c66e230dd68bd04ecae50060",
+          "targetHash": "fdb18c2be5bc45ada8cfef783c77b2f29b7d36d34305a8f8b48a1c16a1e4ccca"
+        }
+      ]
+    }
+  ]
+}

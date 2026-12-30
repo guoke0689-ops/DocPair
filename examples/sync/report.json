@@ -1,0 +1,108 @@
+{
+  "schema": "docpair-sync-report/v1",
+  "files": 7,
+  "paired": 5,
+  "errors": 2,
+  "warnings": 2,
+  "suppressed": 0,
+  "projects": [
+    {
+      "name": "guide",
+      "source": "examples/sync/guide/en",
+      "target": "examples/sync/guide/zh-CN",
+      "sourceLang": "en",
+      "targetLang": "zh",
+      "mode": "directory",
+      "files": 3,
+      "paired": 2,
+      "errors": 2,
+      "warnings": 0,
+      "suppressed": 0,
+      "changes": [
+        {
+          "file": "export.md",
+          "status": "missing"
+        },
+        {
+          "file": "quick.md",
+          "status": "unchanged"
+        },
+        {
+          "file": "start.md",
+          "status": "stale"
+        }
+      ],
+      "issues": [
+        {
+          "file": "export.md",
+          "code": "missing-file",
+          "level": "error",
+          "sourceLine": null,
+          "targetLine": null,
+          "hint": "在译文目录补齐同路径文件，或确认文件是否改名。"
+        },
+        {
+          "file": "start.md",
+          "code": "source-stale",
+          "level": "error",
+          "sourceLine": 1,
+          "targetLine": 1,
+          "hint": "原文已修改，译文未动。对照原文差异更新译文，或人工确认无需修改。"
+        }
+      ]
+    },
+    {
+      "name": "sdk",
+      "source": "examples/sync/sdk/zh-CN",
+      "target": "examples/sync/sdk/en",
+      "sourceLang": "zh",
+      "targetLang": "en",
+      "mode": "directory",
+      "files": 4,
+      "paired": 3,
+      "errors": 0,
+      "warnings": 2,
+      "suppressed": 0,
+      "changes": [
+        {
+          "file": "deleted.md",
+          "status": "deleted"
+        },
+        {
+          "file": "install.md",
+          "status": "added"
+        },
+        {
+          "file": "old.md",
+          "status": "orphan"
+        },
+        {
+          "file": "preview.md",
+          "status": "updated"
+        },
+        {
+          "file": "usage.md",
+          "status": "review"
+        }
+      ],
+      "issues": [
+        {
+          "file": "old.md",
+          "code": "extra-file",
+          "level": "warning",
+          "sourceLine": null,
+          "targetLine": null,
+          "hint": "确认原文是否已删除或改名，检查译文是否需要归档。"
+        },
+        {
+          "file": "usage.md",
+          "code": "both-changed",
+          "level": "warning",
+          "sourceLine": 1,
+          "targetLine": 1,
+          "hint": "两侧均有修改。核对本次原文变更是否都已译出。"
+        }
+      ]
+    }
+  ]
+}

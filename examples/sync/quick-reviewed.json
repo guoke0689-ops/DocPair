@@ -1,0 +1,20 @@
+{
+  "schema": "docpair-sync-snapshot/v1",
+  "projects": [
+    {
+      "name": "docs",
+      "source": "examples/sync/guide/en/quick.md",
+      "target": "examples/sync/guide/zh-CN/quick.md",
+      "sourceLang": "en",
+      "targetLang": "zh",
+      "mode": "file",
+      "files": [
+        {
+          "file": "quick.md",
+          "sourceHash": "c2353a998d40759b989c02d65b5763c11be212661f15c19d82434ed6b8ae96c2",
+          "targetHash": "17ad4c2fa21516c98f054dda328621a2bb23b83e2de190f0cd2de8e702180d2d"
+        }
+      ]
+    }
+  ]
+}
