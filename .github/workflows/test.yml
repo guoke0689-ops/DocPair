@@ -1,0 +1,33 @@
+name: DocPair offline checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - run: npm test
+      - run: npm run check:docs
+      - name: Annotate the paired guides with DocPair
+        uses: ./
+        with:
+          source: README.md
+          target: README.zh-CN.md
+          strict: 'true'
+      - name: Check the reviewed bilingual quick-start fixture against its snapshot
+        uses: ./
+        with:
+          source: examples/sync/guide/en/quick.md
+          target: examples/sync/guide/zh-CN/quick.md
+          snapshot: examples/sync/quick-reviewed.json
+          strict: 'true'
+      - run: npm run build
+      - run: git diff --exit-code -- web/samples.js
+      - run: node eval/run.js --check
+      - run: node eval/model.js --limit 4
