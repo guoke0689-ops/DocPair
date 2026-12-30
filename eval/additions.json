@@ -1,0 +1,1037 @@
+{
+  "groups": [
+    {
+      "slug": "vitepress164",
+      "total": 25,
+      "points": 24,
+      "sites": 4,
+      "ranges": 0,
+      "existing": 1,
+      "unknown": 0,
+      "draftable": 0
+    },
+    {
+      "slug": "router",
+      "total": 130,
+      "points": 10,
+      "sites": 6,
+      "ranges": 106,
+      "existing": 4,
+      "unknown": 10,
+      "draftable": 0
+    },
+    {
+      "slug": "apisix",
+      "total": 764,
+      "points": 86,
+      "sites": 15,
+      "ranges": 552,
+      "existing": 26,
+      "unknown": 100,
+      "draftable": 0
+    }
+  ],
+  "sites": [
+    {
+      "slug": "vitepress164",
+      "file": "docs/en/guide/markdown.md",
+      "target": "docs/zh/guide/markdown.md",
+      "line": 228,
+      "side": "before",
+      "sourceLines": [
+        228,
+        230,
+        232,
+        234,
+        242,
+        244,
+        245,
+        248
+      ]
+    },
+    {
+      "slug": "vitepress164",
+      "file": "docs/en/guide/routing.md",
+      "target": "docs/zh/guide/routing.md",
+      "line": 201,
+      "side": "before",
+      "sourceLines": [
+        204,
+        206
+      ]
+    },
+    {
+      "slug": "vitepress164",
+      "file": "docs/en/guide/using-vue.md",
+      "target": "docs/zh/guide/using-vue.md",
+      "line": 256,
+      "side": "after",
+      "sourceLines": [
+        259,
+        261,
+        263,
+        266,
+        268,
+        269,
+        281,
+        283,
+        285,
+        286,
+        291
+      ]
+    },
+    {
+      "slug": "vitepress164",
+      "file": "docs/en/reference/default-theme-config.md",
+      "target": "docs/zh/reference/default-theme-config.md",
+      "line": 447,
+      "side": "before",
+      "sourceLines": [
+        447,
+        449,
+        452
+      ]
+    },
+    {
+      "slug": "router",
+      "file": "packages/docs/guide/advanced/data-fetching.md",
+      "target": "packages/docs/zh/guide/advanced/data-fetching.md",
+      "line": 17,
+      "side": "before",
+      "sourceLines": [
+        19
+      ],
+      "historyLines": [
+        19
+      ]
+    },
+    {
+      "slug": "router",
+      "file": "packages/docs/guide/advanced/extending-router-link.md",
+      "target": "packages/docs/zh/guide/advanced/extending-router-link.md",
+      "line": 12,
+      "side": "before",
+      "sourceLines": [
+        14
+      ],
+      "historyLines": [
+        14
+      ]
+    },
+    {
+      "slug": "router",
+      "file": "packages/docs/guide/essentials/dynamic-matching.md",
+      "target": "packages/docs/zh/guide/essentials/dynamic-matching.md",
+      "line": 62,
+      "side": "before",
+      "sourceLines": [
+        65
+      ],
+      "historyLines": [
+        65
+      ]
+    },
+    {
+      "slug": "router",
+      "file": "packages/docs/guide/essentials/dynamic-matching.md",
+      "target": "packages/docs/zh/guide/essentials/dynamic-matching.md",
+      "line": 78,
+      "side": "before",
+      "sourceLines": [
+        102
+      ],
+      "historyLines": [
+        102
+      ]
+    },
+    {
+      "slug": "router",
+      "file": "packages/docs/guide/essentials/route-matching-syntax.md",
+      "target": "packages/docs/zh/guide/essentials/route-matching-syntax.md",
+      "line": 115,
+      "side": "after",
+      "sourceLines": [
+        117,
+        119,
+        122
+      ]
+    },
+    {
+      "slug": "router",
+      "file": "packages/docs/guide/migration/index.md",
+      "target": "packages/docs/zh/guide/migration/index.md",
+      "line": 441,
+      "side": "before",
+      "sourceLines": [
+        446,
+        448,
+        450
+      ],
+      "historyLines": [
+        446,
+        448,
+        450
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/admin-api.md",
+      "target": "docs/zh/latest/admin-api.md",
+      "line": 885,
+      "side": "before",
+      "sourceLines": [
+        871,
+        873,
+        876,
+        878,
+        891,
+        912,
+        914,
+        916,
+        928
+      ],
+      "historyLines": [
+        891,
+        912,
+        914,
+        916,
+        928
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/admin-api.md",
+      "target": "docs/zh/latest/admin-api.md",
+      "line": 1511,
+      "side": "before",
+      "sourceLines": [
+        1565,
+        1567,
+        1575,
+        1577,
+        1587,
+        1589,
+        1601,
+        1608,
+        1610,
+        1622,
+        1624,
+        1637,
+        1639,
+        1654
+      ],
+      "historyLines": [
+        1565,
+        1567,
+        1575,
+        1577,
+        1587,
+        1589,
+        1601,
+        1608,
+        1610,
+        1622,
+        1624,
+        1637,
+        1639,
+        1654
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/control-api.md",
+      "target": "docs/zh/latest/control-api.md",
+      "line": 236,
+      "side": "after",
+      "sourceLines": [
+        489,
+        491,
+        493,
+        532,
+        534,
+        536
+      ],
+      "historyLines": [
+        489,
+        491,
+        493,
+        532,
+        534,
+        536
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/plugins/limit-conn.md",
+      "target": "docs/zh/latest/plugins/limit-conn.md",
+      "line": 27,
+      "side": "after",
+      "sourceLines": [
+        29
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/plugins/limit-count.md",
+      "target": "docs/zh/latest/plugins/limit-count.md",
+      "line": 28,
+      "side": "after",
+      "sourceLines": [
+        29
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/plugins/opentelemetry.md",
+      "target": "docs/zh/latest/plugins/opentelemetry.md",
+      "line": 28,
+      "side": "after",
+      "sourceLines": [
+        29
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/plugins/opentelemetry.md",
+      "target": "docs/zh/latest/plugins/opentelemetry.md",
+      "line": 36,
+      "side": "before",
+      "sourceLines": [
+        39,
+        41,
+        43,
+        45,
+        52,
+        54
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/plugins/prometheus.md",
+      "target": "docs/zh/latest/plugins/prometheus.md",
+      "line": 28,
+      "side": "after",
+      "sourceLines": [
+        30
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/plugins/proxy-cache.md",
+      "target": "docs/zh/latest/plugins/proxy-cache.md",
+      "line": 27,
+      "side": "after",
+      "sourceLines": [
+        29
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/plugins/proxy-mirror.md",
+      "target": "docs/zh/latest/plugins/proxy-mirror.md",
+      "line": 27,
+      "side": "after",
+      "sourceLines": [
+        29
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/plugins/public-api.md",
+      "target": "docs/zh/latest/plugins/public-api.md",
+      "line": 27,
+      "side": "after",
+      "sourceLines": [
+        29
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/plugins/real-ip.md",
+      "target": "docs/zh/latest/plugins/real-ip.md",
+      "line": 28,
+      "side": "after",
+      "sourceLines": [
+        30
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/plugins/zipkin.md",
+      "target": "docs/zh/latest/plugins/zipkin.md",
+      "line": 28,
+      "side": "after",
+      "sourceLines": [
+        30
+      ],
+      "historyLines": [
+        30
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/plugins/zipkin.md",
+      "target": "docs/zh/latest/plugins/zipkin.md",
+      "line": 36,
+      "side": "before",
+      "sourceLines": [
+        40,
+        42,
+        46,
+        52
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/terminology/secret.md",
+      "target": "docs/zh/latest/terminology/secret.md",
+      "line": 193,
+      "side": "after",
+      "sourceLines": [
+        196,
+        198,
+        200,
+        202,
+        204,
+        208,
+        213,
+        215,
+        223,
+        225,
+        227,
+        229,
+        233,
+        235,
+        237,
+        244,
+        246,
+        258,
+        260,
+        270,
+        272,
+        285,
+        287,
+        289,
+        291,
+        296,
+        298,
+        300,
+        302,
+        304,
+        308,
+        310,
+        315,
+        317,
+        329,
+        331,
+        333,
+        335
+      ]
+    }
+  ],
+  "inputs": "c595c4e3f9ccec70c8be67deb8934b6ba88d6528aadf6ec0d0e8b677aa972100",
+  "decisions": "526ee258d949fae9ad59156c13c751ac3a99b474d413c977bc9b07c57f6d4ac7",
+  "followup": [
+    {
+      "slug": "router",
+      "file": "packages/docs/guide/advanced/data-fetching.md",
+      "line": 17,
+      "side": "before",
+      "currentLine": 19,
+      "status": "present",
+      "results": [
+        {
+          "sourceLine": 19,
+          "method": "range",
+          "line": 13,
+          "side": null,
+          "draftable": false
+        }
+      ]
+    },
+    {
+      "slug": "router",
+      "file": "packages/docs/guide/advanced/extending-router-link.md",
+      "line": 12,
+      "side": "before",
+      "currentLine": 14,
+      "status": "present",
+      "results": [
+        {
+          "sourceLine": 14,
+          "method": "range",
+          "line": 3,
+          "side": null,
+          "draftable": false
+        }
+      ]
+    },
+    {
+      "slug": "router",
+      "file": "packages/docs/guide/essentials/dynamic-matching.md",
+      "line": 62,
+      "side": "before",
+      "currentLine": 65,
+      "status": "present",
+      "results": [
+        {
+          "sourceLine": 65,
+          "method": "range",
+          "line": 54,
+          "side": null,
+          "draftable": false
+        }
+      ]
+    },
+    {
+      "slug": "router",
+      "file": "packages/docs/guide/essentials/dynamic-matching.md",
+      "line": 78,
+      "side": "before",
+      "currentLine": 99,
+      "status": "present",
+      "results": [
+        {
+          "sourceLine": 102,
+          "method": "range",
+          "line": 54,
+          "side": null,
+          "draftable": false
+        }
+      ]
+    },
+    {
+      "slug": "router",
+      "file": "packages/docs/guide/migration/index.md",
+      "line": 441,
+      "side": "before",
+      "currentLine": 448,
+      "status": "missing",
+      "results": [
+        {
+          "sourceLine": 446,
+          "method": "section",
+          "line": 448,
+          "side": "before",
+          "draftable": false
+        },
+        {
+          "sourceLine": 448,
+          "method": "section",
+          "line": 448,
+          "side": "before",
+          "draftable": false
+        },
+        {
+          "sourceLine": 450,
+          "method": "section",
+          "line": 448,
+          "side": "before",
+          "draftable": false
+        }
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/admin-api.md",
+      "line": 885,
+      "side": "before",
+      "currentLine": 904,
+      "status": "present",
+      "results": [
+        {
+          "sourceLine": 891,
+          "method": "range",
+          "line": 970,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 912,
+          "method": null,
+          "line": null,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 914,
+          "method": "existing",
+          "line": 927,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 916,
+          "method": "existing",
+          "line": 929,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 928,
+          "method": "existing",
+          "line": 941,
+          "side": null,
+          "draftable": false
+        }
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/admin-api.md",
+      "line": 1511,
+      "side": "before",
+      "currentLine": 1575,
+      "status": "present",
+      "results": [
+        {
+          "sourceLine": 1565,
+          "method": null,
+          "line": null,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1567,
+          "method": null,
+          "line": null,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1575,
+          "method": null,
+          "line": null,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1577,
+          "method": null,
+          "line": null,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1587,
+          "method": null,
+          "line": null,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1589,
+          "method": "existing",
+          "line": 1600,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1601,
+          "method": "existing",
+          "line": 1612,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1608,
+          "method": null,
+          "line": null,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1610,
+          "method": null,
+          "line": null,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1622,
+          "method": null,
+          "line": null,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1624,
+          "method": null,
+          "line": null,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1637,
+          "method": null,
+          "line": null,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1639,
+          "method": "existing",
+          "line": 1651,
+          "side": null,
+          "draftable": false
+        },
+        {
+          "sourceLine": 1654,
+          "method": "existing",
+          "line": 1666,
+          "side": null,
+          "draftable": false
+        }
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/control-api.md",
+      "line": 236,
+      "side": "after",
+      "currentLine": 236,
+      "status": "missing",
+      "results": [
+        {
+          "sourceLine": 489,
+          "method": "history",
+          "line": 236,
+          "side": "after",
+          "draftable": false
+        },
+        {
+          "sourceLine": 491,
+          "method": "history",
+          "line": 236,
+          "side": "after",
+          "draftable": false
+        },
+        {
+          "sourceLine": 493,
+          "method": "history",
+          "line": 236,
+          "side": "after",
+          "draftable": false
+        },
+        {
+          "sourceLine": 532,
+          "method": "history",
+          "line": 236,
+          "side": "after",
+          "draftable": false
+        },
+        {
+          "sourceLine": 534,
+          "method": "history",
+          "line": 236,
+          "side": "after",
+          "draftable": false
+        },
+        {
+          "sourceLine": 536,
+          "method": "history",
+          "line": 236,
+          "side": "after",
+          "draftable": false
+        }
+      ]
+    },
+    {
+      "slug": "apisix",
+      "file": "docs/en/latest/plugins/zipkin.md",
+      "line": 28,
+      "side": "after",
+      "currentLine": 30,
+      "status": "present",
+      "results": [
+        {
+          "sourceLine": 30,
+          "method": "existing",
+          "line": 30,
+          "side": null,
+          "draftable": false
+        }
+      ]
+    }
+  ],
+  "baseline": {
+    "groups": [
+      {
+        "slug": "vitepress164",
+        "total": 25,
+        "points": 24,
+        "sites": 4,
+        "ranges": 0,
+        "existing": 1,
+        "unknown": 0,
+        "draftable": 0
+      },
+      {
+        "slug": "router",
+        "total": 130,
+        "points": 3,
+        "sites": 1,
+        "ranges": 110,
+        "existing": 4,
+        "unknown": 13,
+        "draftable": 0
+      },
+      {
+        "slug": "apisix",
+        "total": 764,
+        "points": 60,
+        "sites": 12,
+        "ranges": 559,
+        "existing": 26,
+        "unknown": 119,
+        "draftable": 0
+      }
+    ],
+    "sites": [
+      {
+        "slug": "vitepress164",
+        "file": "docs/en/guide/markdown.md",
+        "target": "docs/zh/guide/markdown.md",
+        "line": 228,
+        "side": "before",
+        "sourceLines": [
+          228,
+          230,
+          232,
+          234,
+          242,
+          244,
+          245,
+          248
+        ]
+      },
+      {
+        "slug": "vitepress164",
+        "file": "docs/en/guide/routing.md",
+        "target": "docs/zh/guide/routing.md",
+        "line": 201,
+        "side": "before",
+        "sourceLines": [
+          204,
+          206
+        ]
+      },
+      {
+        "slug": "vitepress164",
+        "file": "docs/en/guide/using-vue.md",
+        "target": "docs/zh/guide/using-vue.md",
+        "line": 256,
+        "side": "after",
+        "sourceLines": [
+          259,
+          261,
+          263,
+          266,
+          268,
+          269,
+          281,
+          283,
+          285,
+          286,
+          291
+        ]
+      },
+      {
+        "slug": "vitepress164",
+        "file": "docs/en/reference/default-theme-config.md",
+        "target": "docs/zh/reference/default-theme-config.md",
+        "line": 447,
+        "side": "before",
+        "sourceLines": [
+          447,
+          449,
+          452
+        ]
+      },
+      {
+        "slug": "router",
+        "file": "packages/docs/guide/essentials/route-matching-syntax.md",
+        "target": "packages/docs/zh/guide/essentials/route-matching-syntax.md",
+        "line": 115,
+        "side": "after",
+        "sourceLines": [
+          117,
+          119,
+          122
+        ]
+      },
+      {
+        "slug": "apisix",
+        "file": "docs/en/latest/admin-api.md",
+        "target": "docs/zh/latest/admin-api.md",
+        "line": 885,
+        "side": "before",
+        "sourceLines": [
+          871,
+          873,
+          876,
+          878
+        ]
+      },
+      {
+        "slug": "apisix",
+        "file": "docs/en/latest/plugins/limit-conn.md",
+        "target": "docs/zh/latest/plugins/limit-conn.md",
+        "line": 27,
+        "side": "after",
+        "sourceLines": [
+          29
+        ]
+      },
+      {
+        "slug": "apisix",
+        "file": "docs/en/latest/plugins/limit-count.md",
+        "target": "docs/zh/latest/plugins/limit-count.md",
+        "line": 28,
+        "side": "after",
+        "sourceLines": [
+          29
+        ]
+      },
+      {
+        "slug": "apisix",
+        "file": "docs/en/latest/plugins/opentelemetry.md",
+        "target": "docs/zh/latest/plugins/opentelemetry.md",
+        "line": 28,
+        "side": "after",
+        "sourceLines": [
+          29
+        ]
+      },
+      {
+        "slug": "apisix",
+        "file": "docs/en/latest/plugins/opentelemetry.md",
+        "target": "docs/zh/latest/plugins/opentelemetry.md",
+        "line": 36,
+        "side": "before",
+        "sourceLines": [
+          39,
+          41,
+          43,
+          45,
+          52,
+          54
+        ]
+      },
+      {
+        "slug": "apisix",
+        "file": "docs/en/latest/plugins/prometheus.md",
+        "target": "docs/zh/latest/plugins/prometheus.md",
+        "line": 28,
+        "side": "after",
+        "sourceLines": [
+          30
+        ]
+      },
+      {
+        "slug": "apisix",
+        "file": "docs/en/latest/plugins/proxy-cache.md",
+        "target": "docs/zh/latest/plugins/proxy-cache.md",
+        "line": 27,
+        "side": "after",
+        "sourceLines": [
+          29
+        ]
+      },
+      {
+        "slug": "apisix",
+        "file": "docs/en/latest/plugins/proxy-mirror.md",
+        "target": "docs/zh/latest/plugins/proxy-mirror.md",
+        "line": 27,
+        "side": "after",
+        "sourceLines": [
+          29
+        ]
+      },
+      {
+        "slug": "apisix",
+        "file": "docs/en/latest/plugins/public-api.md",
+        "target": "docs/zh/latest/plugins/public-api.md",
+        "line": 27,
+        "side": "after",
+        "sourceLines": [
+          29
+        ]
+      },
+      {
+        "slug": "apisix",
+        "file": "docs/en/latest/plugins/real-ip.md",
+        "target": "docs/zh/latest/plugins/real-ip.md",
+        "line": 28,
+        "side": "after",
+        "sourceLines": [
+          30
+        ]
+      },
+      {
+        "slug": "apisix",
+        "file": "docs/en/latest/plugins/zipkin.md",
+        "target": "docs/zh/latest/plugins/zipkin.md",
+        "line": 36,
+        "side": "before",
+        "sourceLines": [
+          40,
+          42,
+          46,
+          52
+        ]
+      },
+      {
+        "slug": "apisix",
+        "file": "docs/en/latest/terminology/secret.md",
+        "target": "docs/zh/latest/terminology/secret.md",
+        "line": 193,
+        "side": "after",
+        "sourceLines": [
+          196,
+          198,
+          200,
+          202,
+          204,
+          208,
+          213,
+          215,
+          223,
+          225,
+          227,
+          229,
+          233,
+          235,
+          237,
+          244,
+          246,
+          258,
+          260,
+          270,
+          272,
+          285,
+          287,
+          289,
+          291,
+          296,
+          298,
+          300,
+          302,
+          304,
+          308,
+          310,
+          315,
+          317,
+          329,
+          331,
+          333,
+          335
+        ]
+      }
+    ],
+    "inputs": "c595c4e3f9ccec70c8be67deb8934b6ba88d6528aadf6ec0d0e8b677aa972100",
+    "decisions": "47dfda7685ff02dba8b8a0054822375b966a8f0729b2e4216fbb3ca450919dcf",
+    "followup": []
+  },
+  "reviewDigest": "e5d53d59b8455e232f72ff355199099233a534d4559e2ae8e42ce6a43a6ea5d1"
+}

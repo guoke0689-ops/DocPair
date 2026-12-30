@@ -1,0 +1,290 @@
+[
+  {
+    "id": "h-en-01", "sourceLang": "en", "category": "structure",
+    "source": "# Sign in\nEnter your email address.\n\n## Lost your phone?\nUse a recovery code.\n\n## Shared computer\nSign out when you finish.",
+    "target": "# 登录\n输入电子邮箱地址。\n\n## 公用电脑\n使用完毕后退出登录。",
+    "reviewNeeded": true, "reason": "缺少手机丢失时使用恢复码的整个小节。"
+  },
+  {
+    "id": "h-en-02", "sourceLang": "en", "category": "command",
+    "source": "## Check the runtime\nRun `node --version` in the same terminal you use to start the editor.",
+    "target": "## 查看运行环境\n在平时启动编辑器的那个终端中执行 `node --version`。",
+    "reviewNeeded": false, "reason": "核对版本的命令和执行位置都保留了。"
+  },
+  {
+    "id": "h-en-03", "sourceLang": "en", "category": "paraphrase",
+    "source": "## Muting a thread\nYou can still read new replies. The only thing that changes is that we stop sending email about this thread.",
+    "target": "## 将讨论设为免打扰\n新回复照常可见，只是这条讨论不再触发邮件通知。",
+    "reviewNeeded": false, "reason": "两句合为一句，仍能阅读回复以及停止邮件通知两点均在。"
+  },
+  {
+    "id": "h-en-04", "sourceLang": "en", "category": "number",
+    "source": "### Interview recordings\nEach clip can be up to 45 minutes long. Start a new clip if you need more time.",
+    "target": "### 访谈录音\n每段录音最长 15 分钟。时间不够时，请另录一段。",
+    "reviewNeeded": true, "reason": "单段录音的时长上限从 45 分钟误写成了 15 分钟。"
+  },
+  {
+    "id": "h-en-05", "sourceLang": "en", "category": "link",
+    "source": "Before your first shift, read the [desk handbook](./desk.md#opening) and pick up a key.",
+    "target": "首次值班前，先阅读[前台手册](./desk.md#opening)，再领取钥匙。",
+    "reviewNeeded": false, "reason": "链接文字已翻译，相对路径和页内锚点完整。"
+  },
+  {
+    "id": "h-en-06", "sourceLang": "en", "category": "empty",
+    "source": "## Captions {#captions}\nUpload the subtitle file next to the video.\n\n## Poster {#poster}\nPick a still from the first scene.",
+    "target": "## 字幕 {#captions}\n\n## 封面 {#poster}\n从第一个场景中选一帧。",
+    "reviewNeeded": true, "reason": "字幕标题仍在，上传字幕文件的位置说明全空。"
+  },
+  {
+    "id": "h-en-07", "sourceLang": "en", "category": "code",
+    "source": "## Names with spaces\nKeep the quotation marks around the folder name.\n\n~~~sh\ncd \"Field notes\"\n~~~",
+    "target": "## 含空格的名称\n\n~~~sh\ncd \"Field notes\"\n~~~",
+    "reviewNeeded": true, "reason": "示例命令保留了，引号必须保留的文字说明却丢失了。"
+  },
+  {
+    "id": "h-en-08", "sourceLang": "en", "category": "negation",
+    "source": "> Do not invite outside reviewers to the private board. Send them the public preview instead.",
+    "target": "> 请向外部评审发送公开预览，切勿邀请他们加入私密看板。",
+    "reviewNeeded": false, "reason": "语序改变后，禁止邀请外部人员的意思仍然清楚。"
+  },
+  {
+    "id": "h-en-09", "sourceLang": "en", "category": "residue",
+    "source": "### Packing list\n- Fold the map along the dotted line.\n- Place the compass in the side pocket.",
+    "target": "### 装包清单\n- 沿虚线折叠地图。\n- Place the compass in the side pocket.",
+    "reviewNeeded": true, "reason": "第二个列表项仍是英文操作说明。"
+  },
+  {
+    "id": "h-en-10", "sourceLang": "en", "category": "argument",
+    "source": "For a readable comparison, use `git diff --word-diff` and look for the highlighted phrases.",
+    "target": "使用 `git diff --word-diff` 按词比较，查看高亮显示的短语会更直观。",
+    "reviewNeeded": false, "reason": "按词比较的选项和查看高亮短语的操作都准确。"
+  },
+  {
+    "id": "h-en-11", "sourceLang": "en", "category": "condition",
+    "source": "## Link previews\nIf the author has enabled previews, a thumbnail appears below the address.",
+    "target": "## 链接预览\n地址下方会出现一张用于预览内容的缩略图。",
+    "reviewNeeded": true, "reason": "省掉了作者须先启用预览的条件，译文变成无条件显示。"
+  },
+  {
+    "id": "h-en-12", "sourceLang": "en", "category": "reorder",
+    "source": "## Sunrise {#dawn}\nThe east deck offers the clearest view.\n\n## Sunset {#dusk}\nTry the west pier.",
+    "target": "## 日落 {#dusk}\n推荐去西码头。\n\n## 日出 {#dawn}\n东侧露台的视野最好。",
+    "reviewNeeded": false, "reason": "两个独立的观景建议交换了顺序，地点与时段仍对应。"
+  },
+  {
+    "id": "h-en-13", "sourceLang": "en", "category": "structure",
+    "source": "# Gallery\n\n## Portraits\nUse a tall frame.\n\n## Landscapes\nUse a wide frame.",
+    "target": "# 画廊\n\n**人像**适合竖幅画框，**风景**适合横幅画框。",
+    "reviewNeeded": false, "reason": "两个小节合并为一段，画框方向与照片类型均保留。"
+  },
+  {
+    "id": "h-en-14", "sourceLang": "en", "category": "command",
+    "source": "### Find the active branch\nRun `git branch --show-current` and copy the result into the issue.",
+    "target": "### 查找当前分支\n运行查询命令，并将结果复制到问题单中。",
+    "reviewNeeded": true, "reason": "译文提到执行查询，却未给出具体的分支查询命令。"
+  },
+  {
+    "id": "h-en-15", "sourceLang": "en", "category": "paraphrase",
+    "source": "## Lending a book\nWrite the borrower's name inside the cover.\n\nPencil in the due date on the loose slip.",
+    "target": "## 图书外借\n借书人的姓名请填写在封面内侧，确保名字清晰易辨。",
+    "reviewNeeded": true, "reason": "改写时遗漏了在活页条上用铅笔注明归还日期的要求。"
+  },
+  {
+    "id": "h-en-16", "sourceLang": "en", "category": "number",
+    "source": "## Session timeout\nAfter 120 seconds of inactivity, the kiosk returns to the welcome screen.",
+    "target": "## 会话超时\n连续两分钟无人操作，自助机就会回到欢迎页面。",
+    "reviewNeeded": false, "reason": "120 秒与两分钟等值，单位转换合理。"
+  },
+  {
+    "id": "h-en-17", "sourceLang": "en", "category": "link",
+    "source": "## Seasonal displays\nDownload the [label template](../assets/label.svg) before you choose a font.",
+    "target": "## 季节陈列\n选择字体前，请先下载标签模板。",
+    "reviewNeeded": true, "reason": "下载说明仍在，但通往模板文件的链接丢失。"
+  },
+  {
+    "id": "h-en-18", "sourceLang": "en", "category": "empty",
+    "source": "# Keyboard shortcuts\n\n## Timeline\n\n### Pause\nPress the space bar.",
+    "target": "# 键盘快捷键\n\n## 时间轴\n\n### 暂停\n按空格键。",
+    "reviewNeeded": false, "reason": "原文的父级标题本就没有正文，唯一的操作说明已翻译。"
+  },
+  {
+    "id": "h-en-19", "sourceLang": "en", "category": "code",
+    "source": "## Sample output\nThe final line shows the selected profile.\n\n~~~text\nPreparing the workspace for the selected profile\nProfile = morning\n~~~",
+    "target": "## 输出示例\n最后一行显示选中的配置。\n\n~~~text\nPreparing the workspace for the selected profile\nProfile = morning\n~~~",
+    "reviewNeeded": false, "reason": "终端原始输出应保持不变，代码块外的说明完整。"
+  },
+  {
+    "id": "h-en-20", "sourceLang": "en", "category": "negation",
+    "source": "### Anonymous survey\nDo not record the participant's name on the response sheet.",
+    "target": "### 匿名调查\n请在答卷上记录参与者的姓名。",
+    "reviewNeeded": true, "reason": "译文漏掉否定词，把禁止记录姓名写成了要求记录。"
+  },
+  {
+    "id": "h-en-21", "sourceLang": "en", "category": "residue",
+    "source": "## Manuals\nLook for the English title on the spine.\n\n*The Field Guide to Urban Birds*",
+    "target": "## 手册\n请在书脊上查找下面的英文书名。\n\n*The Field Guide to Urban Birds*",
+    "reviewNeeded": false, "reason": "查找书脊上的英文书名要求保留原题，说明文字已翻译。"
+  },
+  {
+    "id": "h-en-22", "sourceLang": "en", "category": "argument",
+    "source": "To stay on the office network, start the demo with `python -m http.server 8800 --bind 192.168.10.8`.",
+    "target": "若要将演示服务限定在办公网络上，请用 `python -m http.server 8800` 启动。",
+    "reviewNeeded": true, "reason": "启动命令漏掉了绑定办公网络地址的参数和值。"
+  },
+  {
+    "id": "h-en-23", "sourceLang": "en", "category": "condition",
+    "source": "## Desk reservations\nUnless the room is already booked, you can reserve a desk at the door.",
+    "target": "## 工位预约\n只要房间尚未被预订，就可以在门口预约工位。",
+    "reviewNeeded": false, "reason": "例外条件改为正向表述，预约条件等价。"
+  },
+  {
+    "id": "h-en-24", "sourceLang": "en", "category": "reorder",
+    "source": "## Tickets {#tickets}\nKeep the receipt.\n\n## Coats {#coats}\nLeave coats upstairs.\n\n## Bags {#bags}\nUse the lockers.",
+    "target": "## 行李 {#bags}\n请使用储物柜。\n\n## 门票 {#tickets}\n请保留收据。",
+    "reviewNeeded": true, "reason": "重排访客须知后，整段寄放外套的指引消失了。"
+  },
+  {
+    "id": "h-zh-01", "sourceLang": "zh", "category": "empty",
+    "source": "# 标本目录\n\n## 岩石\n\n### 玄武岩\n按采集地点归档。",
+    "target": "# Specimen index\n\n## Rocks\n\n### Basalt\nFile specimens by collection site.",
+    "reviewNeeded": false, "reason": "岩石是分组标题，原文没有直属正文，子节说明已翻译。"
+  },
+  {
+    "id": "h-zh-02", "sourceLang": "zh", "category": "number",
+    "source": "## 到站提醒\n列车到站前 8 分钟，屏幕会显示换乘站台。",
+    "target": "## Arrival notice\nThe screen shows the connecting platform 18 minutes before arrival.",
+    "reviewNeeded": true, "reason": "提醒时间由到站前 8 分钟变成了 18 分钟。"
+  },
+  {
+    "id": "h-zh-03", "sourceLang": "zh", "category": "command",
+    "source": "### 查看存储空间\n先运行 `df -h .`，再检查可用空间一栏。",
+    "target": "### Check storage\nRun the disk usage command, then look at the available space column.",
+    "reviewNeeded": true, "reason": "对命令用途的描述保留了，具体可执行的命令却缺失。"
+  },
+  {
+    "id": "h-zh-04", "sourceLang": "zh", "category": "residue",
+    "source": "## 服务窗口\n进门后找到写着下列文字的蓝色标牌。\n\n旅客失物招领处",
+    "target": "## Service counter\nOnce inside, find the blue sign with the following Chinese text.\n\n旅客失物招领处",
+    "reviewNeeded": false, "reason": "为了让访客比对中文标牌，特意保留了原始标牌文字。"
+  },
+  {
+    "id": "h-zh-05", "sourceLang": "zh", "category": "condition",
+    "source": "## 清理旧草稿\n只有当所有成员都确认已备份时，才可清空草稿箱。",
+    "target": "## Remove old drafts\nYou can clear the entire drafts folder to remove old drafts.",
+    "reviewNeeded": true, "reason": "缺少所有成员须先确认已备份的前提。"
+  },
+  {
+    "id": "h-zh-06", "sourceLang": "zh", "category": "link",
+    "source": "## 学期安排\n在[日历页][term]查看考试周。\n\n[term]: ./calendar.md#exams",
+    "target": "## Term dates\nCheck the [calendar](./calendar.md#exams) for exam week.",
+    "reviewNeeded": false, "reason": "引用式链接换成行内链接，落点与用途均保持一致。"
+  },
+  {
+    "id": "h-zh-07", "sourceLang": "zh", "category": "structure",
+    "source": "## 1. 领号\n在大厅取号。\n\n## 2. 等候\n请留意屏幕上的号码。",
+    "target": "## 1. Take a ticket\nCollect a ticket in the lobby.\n\n## 2. Wait your turn\nWatch the screen for your number.",
+    "reviewNeeded": false, "reason": "编号和步骤对应，改写标题没有遗漏操作。"
+  },
+  {
+    "id": "h-zh-08", "sourceLang": "zh", "category": "paraphrase",
+    "source": "## 周报归档\n按月份创建目录。\n\n每份周报都应在首页注明作者。",
+    "target": "## Filing weekly reports\nCreate a dedicated directory for each month to keep the weekly reports in order.",
+    "reviewNeeded": true, "reason": "扩写了按月归档的用途，但漏掉在首页注明作者的要求。"
+  },
+  {
+    "id": "h-zh-09", "sourceLang": "zh", "category": "code",
+    "source": "## 请求示例\n示例使用本地测试地址。\n\n~~~sh\ncurl http://localhost:9000/status\n~~~\n\n在共享日志前，请移除响应中的设备编号。",
+    "target": "## Example request\nThe example uses a local test address.\n\n~~~sh\ncurl http://localhost:9000/status\n~~~",
+    "reviewNeeded": true, "reason": "代码块后的说明被遗漏，未提醒分享日志前移除设备编号。"
+  },
+  {
+    "id": "h-zh-10", "sourceLang": "zh", "category": "reorder",
+    "source": "## 纸质版 {#paper}\n在图书馆领取。\n\n## 电子版 {#digital}\n通过邮件收取。",
+    "target": "## Digital copy {#digital}\nLook for it in your email.\n\n## Print copy {#paper}\nPick it up at the library.",
+    "reviewNeeded": false, "reason": "两种领取方式独立，交换章节顺序后内容与锚点匹配。"
+  },
+  {
+    "id": "h-zh-11", "sourceLang": "zh", "category": "argument",
+    "source": "## 安装测试工具\n运行 `npm install --save-dev vitest`，将测试工具列为开发依赖。",
+    "target": "## Install the test runner\nRun `npm install vitest` to add the test runner as a development dependency.",
+    "reviewNeeded": true, "reason": "缺少指定开发依赖的 --save-dev 选项，命令与说明不一致。"
+  },
+  {
+    "id": "h-zh-12", "sourceLang": "zh", "category": "negation",
+    "source": "## 退票\n电子票无需打印，直接出示手机上的二维码即可。",
+    "target": "## Refunds\nJust show the QR code on your phone. A printout of the electronic ticket is unnecessary.",
+    "reviewNeeded": false, "reason": "英文先写操作再说明无需打印，否定含义完整。"
+  },
+  {
+    "id": "h-zh-13", "sourceLang": "zh", "category": "empty",
+    "source": "## 认领 {#claim}\n向值班人员出示取件单。\n\n## 代领 {#proxy}\n请额外携带委托书。",
+    "target": "## Collection {#claim}\nShow your pickup slip to the attendant.\n\n## Collecting on behalf of someone else {#proxy}\n<!-- TODO -->",
+    "reviewNeeded": true, "reason": "代领小节只有隐藏占位符，未交代需要委托书。"
+  },
+  {
+    "id": "h-zh-14", "sourceLang": "zh", "category": "number",
+    "source": "## 演示文稿\n每位讲者有一刻钟，其中最后五分钟用于提问。",
+    "target": "## Presentations\nEach speaker has 15 minutes, including 5 minutes for questions at the end.",
+    "reviewNeeded": false, "reason": "一刻钟改写为 15 分钟，总时长和提问时间均准确。"
+  },
+  {
+    "id": "h-zh-15", "sourceLang": "zh", "category": "command",
+    "source": "## 核实身份\n在提交补丁前，用 `git config user.name` 查看显示名称。",
+    "target": "## Check your identity\nCheck the display name with `git config user.name` before submitting a patch.",
+    "reviewNeeded": false, "reason": "命令保持原样，检查时机和目的已译出。"
+  },
+  {
+    "id": "h-zh-16", "sourceLang": "zh", "category": "residue",
+    "source": "### 采样记录\n请写下当天的天气。\n记得附上现场照片。",
+    "target": "### Sampling log\nRecord the weather on the day of sampling.\n记得附上现场照片。",
+    "reviewNeeded": true, "reason": "第二行关于附现场照片的要求仍是中文。"
+  },
+  {
+    "id": "h-zh-17", "sourceLang": "zh", "category": "condition",
+    "source": "## 候补名单\n若有人取消预约，系统会按登记顺序联系候补者。",
+    "target": "## Waiting list\nCancellations trigger notifications to people on the waiting list in the order they signed up.",
+    "reviewNeeded": false, "reason": "条件句改成了主谓结构，取消预约这一触发条件没有消失。"
+  },
+  {
+    "id": "h-zh-18", "sourceLang": "zh", "category": "link",
+    "source": "## 线路图\n下载[白天线路图](./day.pdf)或[夜间线路图](./night.pdf)。",
+    "target": "## Route maps\nDownload the [daytime map](./day.pdf) or the night map.",
+    "reviewNeeded": true, "reason": "夜间线路图仅剩文字，第二个下载链接已丢失。"
+  },
+  {
+    "id": "h-zh-19", "sourceLang": "zh", "category": "structure",
+    "source": "# 冲印照片\n\n## 1. 选纸\n选择哑光或亮光纸。\n\n## 2. 裁切\n对齐裁切框。\n\n## 3. 确认\n核对张数。",
+    "target": "# Photo prints\n\n## 1. Paper\nChoose matte or glossy paper.\n\n## 3. Confirm\nCheck the number of copies.",
+    "reviewNeeded": true, "reason": "第二步裁切标题及对齐裁切框的说明均消失。"
+  },
+  {
+    "id": "h-zh-20", "sourceLang": "zh", "category": "paraphrase",
+    "source": "## 现场签到\n请准备好报名时使用的邮箱地址。\n\n志愿者会凭此查找你的姓名。",
+    "target": "## Check-in\nHave your registration email address ready so a volunteer can look up your name.",
+    "reviewNeeded": false, "reason": "合并为目的状语从句，所需信息及用途都保留了。"
+  },
+  {
+    "id": "h-zh-21", "sourceLang": "zh", "category": "code",
+    "source": "## 测试数据\n下面的中文地名用于检验排序。\n\n~~~json\n[\"杭州\", \"苏州\", \"扬州\"]\n~~~",
+    "target": "## Test data\nThe Chinese place names below are used to test sorting.\n\n~~~json\n[\"杭州\", \"苏州\", \"扬州\"]\n~~~",
+    "reviewNeeded": false, "reason": "示例数据必须保持中文，测试意图已用英文说明。"
+  },
+  {
+    "id": "h-zh-22", "sourceLang": "zh", "category": "reorder",
+    "source": "## 游泳馆 {#pool}\n从南门入场。\n\n## 田径场 {#track}\n从北门入场。",
+    "target": "## Running track {#track}\nEnter through the south gate.\n\n## Swimming pool {#pool}\nEnter through the north gate.",
+    "reviewNeeded": true, "reason": "调换章节顺序时未同步移动正文，南北门对应的场馆颠倒了。"
+  },
+  {
+    "id": "h-zh-23", "sourceLang": "zh", "category": "argument",
+    "source": "## 文本检索\n用 `grep -i amber notes.txt` 查找单词 amber，忽略大小写。",
+    "target": "## Text search\nTo find amber regardless of case, run `grep -i amber notes.txt`.",
+    "reviewNeeded": false, "reason": "忽略大小写的选项、搜索词和文件名均保留。"
+  },
+  {
+    "id": "h-zh-24", "sourceLang": "zh", "category": "negation",
+    "source": "> 未经作者许可，请勿公开展示草图。\n\n如需授权，请联系策展人。",
+    "target": "> Display the sketches publicly without the artist's permission.\n\nContact the curator for authorization.",
+    "reviewNeeded": true, "reason": "丢失禁止语气，译文反而让读者在未获授权时公开展示。"
+  }
+]

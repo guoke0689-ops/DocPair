@@ -1,0 +1,105 @@
+{
+  "engine": "0.1.0",
+  "description": "Offline per-pair findings captured with the 0.1.0 checker on the same fixed fixtures.",
+  "cases": {
+    "en-01": [
+      "missing-section"
+    ],
+    "en-02": [],
+    "en-03": [],
+    "en-04": [],
+    "en-05": [
+      "untranslated"
+    ],
+    "en-06": [],
+    "en-07": [
+      "empty-section"
+    ],
+    "en-08": [
+      "missing-section"
+    ],
+    "zh-01": [],
+    "zh-02": [
+      "missing-section"
+    ],
+    "zh-03": [],
+    "zh-04": [],
+    "zh-05": [],
+    "zh-06": [
+      "untranslated"
+    ],
+    "zh-07": [],
+    "zh-08": [
+      "empty-section"
+    ],
+    "h-en-01": [
+      "missing-section"
+    ],
+    "h-en-02": [],
+    "h-en-03": [],
+    "h-en-04": [],
+    "h-en-05": [],
+    "h-en-06": [
+      "empty-section"
+    ],
+    "h-en-07": [
+      "empty-section"
+    ],
+    "h-en-08": [],
+    "h-en-09": [
+      "untranslated"
+    ],
+    "h-en-10": [],
+    "h-en-11": [],
+    "h-en-12": [],
+    "h-en-13": [
+      "missing-section",
+      "missing-section"
+    ],
+    "h-en-14": [],
+    "h-en-15": [],
+    "h-en-16": [],
+    "h-en-17": [],
+    "h-en-18": [],
+    "h-en-19": [],
+    "h-en-20": [],
+    "h-en-21": [],
+    "h-en-22": [],
+    "h-en-23": [],
+    "h-en-24": [
+      "missing-section"
+    ],
+    "h-zh-01": [],
+    "h-zh-02": [],
+    "h-zh-03": [],
+    "h-zh-04": [
+      "untranslated"
+    ],
+    "h-zh-05": [],
+    "h-zh-06": [],
+    "h-zh-07": [],
+    "h-zh-08": [],
+    "h-zh-09": [],
+    "h-zh-10": [],
+    "h-zh-11": [],
+    "h-zh-12": [],
+    "h-zh-13": [
+      "empty-section"
+    ],
+    "h-zh-14": [],
+    "h-zh-15": [],
+    "h-zh-16": [
+      "untranslated"
+    ],
+    "h-zh-17": [],
+    "h-zh-18": [],
+    "h-zh-19": [
+      "missing-section"
+    ],
+    "h-zh-20": [],
+    "h-zh-21": [],
+    "h-zh-22": [],
+    "h-zh-23": [],
+    "h-zh-24": []
+  }
+}

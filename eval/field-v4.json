@@ -1,0 +1,280 @@
+[
+  {
+    "slug": "vitepress164",
+    "paired": 36,
+    "sourceOnly": 0,
+    "targetOnly": 0,
+    "flagged": 11,
+    "errors": 4,
+    "warnings": 21,
+    "codes": {
+      "missing-literal": 7,
+      "untranslated": 7,
+      "missing-section": 4,
+      "missing-link": 5,
+      "missing-paragraph": 1,
+      "number-mismatch": 1
+    },
+    "historical": {
+      "compared": 36,
+      "sourceChanged": 15,
+      "targetUnchanged": 3,
+      "added": 25,
+      "modified": 48,
+      "deleted": 0,
+      "eligible": 0,
+      "locatedModified": 48,
+      "locatedDeleted": 0,
+      "locatedAdded": 24,
+      "additionSites": 4,
+      "additionRanges": 0,
+      "additionExisting": 1,
+      "additionDraftable": 0,
+      "currentEligible": 0
+    },
+    "sha256": "30f3f52af2a07120d36958595fff7db4fd043218b4709356b38856bb44a5248f"
+  },
+  {
+    "slug": "router",
+    "paired": 24,
+    "sourceOnly": 0,
+    "targetOnly": 0,
+    "flagged": 21,
+    "errors": 2,
+    "warnings": 39,
+    "codes": {
+      "untranslated": 25,
+      "missing-paragraph": 2,
+      "missing-section": 2,
+      "missing-literal": 5,
+      "number-mismatch": 5,
+      "missing-link": 2
+    },
+    "historical": {
+      "compared": 23,
+      "sourceChanged": 15,
+      "targetUnchanged": 2,
+      "added": 130,
+      "modified": 41,
+      "deleted": 52,
+      "eligible": 4,
+      "locatedModified": 36,
+      "locatedDeleted": 40,
+      "locatedAdded": 3,
+      "additionSites": 1,
+      "additionRanges": 110,
+      "additionExisting": 4,
+      "additionDraftable": 0,
+      "currentEligible": 0
+    },
+    "sha256": "f6ba9a09e77899f28b05f78d55e7ad615a608a047235c74b70e631b8f33cc79f"
+  },
+  {
+    "slug": "apisix",
+    "paired": 143,
+    "sourceOnly": 29,
+    "targetOnly": 3,
+    "flagged": 99,
+    "errors": 80,
+    "warnings": 294,
+    "codes": {
+      "missing-link": 80,
+      "missing-literal": 108,
+      "untranslated": 5,
+      "number-mismatch": 32,
+      "short-section": 8,
+      "missing-section": 65,
+      "extra-section": 46,
+      "empty-section": 15,
+      "missing-paragraph": 15
+    },
+    "historical": {
+      "compared": 140,
+      "sourceChanged": 33,
+      "targetUnchanged": 6,
+      "added": 764,
+      "modified": 62,
+      "deleted": 517,
+      "eligible": 3,
+      "locatedModified": 45,
+      "locatedDeleted": 217,
+      "locatedAdded": 60,
+      "additionSites": 12,
+      "additionRanges": 559,
+      "additionExisting": 26,
+      "additionDraftable": 0,
+      "currentEligible": 0
+    },
+    "sha256": "36bad5b4a0c9380f860e33f1ba28af7ee4cc3ce0efe672cf74e93dbe8ea40a80"
+  },
+  {
+    "slug": "fastapi",
+    "paired": 101,
+    "sourceOnly": 40,
+    "targetOnly": 0,
+    "flagged": 86,
+    "errors": 77,
+    "warnings": 574,
+    "codes": {
+      "untranslated": 219,
+      "missing-literal": 121,
+      "missing-link": 58,
+      "missing-paragraph": 30,
+      "number-mismatch": 118,
+      "missing-section": 76,
+      "short-section": 5,
+      "extra-section": 23,
+      "empty-section": 1
+    },
+    "historical": null,
+    "sha256": "8505ce480b2889d07488c8be768a9a3946cefbc7a5c56325fa95f2c53aeec3d2"
+  },
+  {
+    "slug": "pinia",
+    "paired": 6,
+    "sourceOnly": 0,
+    "targetOnly": 0,
+    "flagged": 6,
+    "errors": 0,
+    "warnings": 9,
+    "codes": {
+      "untranslated": 9
+    },
+    "historical": null,
+    "sha256": "eaa4b7e81de614c7990662ecb7c26d503559f39bb11667f3fb70eb5032325a89"
+  },
+  {
+    "slug": "tauri-docs",
+    "paired": 31,
+    "sourceOnly": 0,
+    "targetOnly": 0,
+    "flagged": 16,
+    "errors": 52,
+    "warnings": 43,
+    "codes": {
+      "empty-section": 1,
+      "missing-link": 11,
+      "untranslated": 4,
+      "missing-literal": 12,
+      "short-section": 5,
+      "missing-section": 51,
+      "extra-section": 2,
+      "missing-paragraph": 9
+    },
+    "historical": null,
+    "sha256": "ac3de98308a44f291869f97f1f8842262f9d1853bbcbcb8abb8fa11ff6a15372"
+  },
+  {
+    "slug": "ant-design",
+    "paired": 71,
+    "sourceOnly": 0,
+    "targetOnly": 0,
+    "flagged": 39,
+    "errors": 6,
+    "warnings": 87,
+    "codes": {
+      "missing-literal": 51,
+      "number-mismatch": 16,
+      "extra-section": 10,
+      "untranslated": 2,
+      "missing-link": 5,
+      "missing-section": 5,
+      "empty-section": 1,
+      "short-section": 3
+    },
+    "historical": null,
+    "sha256": "f4af82a2572474cce02d515dcf976739cd06a667ad08608a7181a06a920b46d2"
+  },
+  {
+    "slug": "ant-design-vue",
+    "paired": 68,
+    "sourceOnly": 0,
+    "targetOnly": 1,
+    "flagged": 40,
+    "errors": 13,
+    "warnings": 86,
+    "codes": {
+      "missing-literal": 52,
+      "number-mismatch": 17,
+      "extra-section": 13,
+      "missing-section": 12,
+      "short-section": 1,
+      "missing-link": 3,
+      "empty-section": 1
+    },
+    "historical": null,
+    "sha256": "0295ccd79dcbb64d3be267635c257371193bb76d76a1f14c06e9bf787597b847"
+  },
+  {
+    "slug": "ant-design-mobile",
+    "paired": 72,
+    "sourceOnly": 0,
+    "targetOnly": 0,
+    "flagged": 25,
+    "errors": 3,
+    "warnings": 38,
+    "codes": {
+      "missing-literal": 34,
+      "missing-section": 2,
+      "extra-section": 3,
+      "empty-section": 1,
+      "number-mismatch": 1
+    },
+    "historical": null,
+    "sha256": "c7eb492c317404d35470cb5e937d33e983b42fd681d6a6b7e2da770471862d64"
+  },
+  {
+    "slug": "vant",
+    "paired": 82,
+    "sourceOnly": 4,
+    "targetOnly": 0,
+    "flagged": 81,
+    "errors": 1,
+    "warnings": 288,
+    "codes": {
+      "missing-literal": 107,
+      "untranslated": 67,
+      "missing-link": 30,
+      "number-mismatch": 6,
+      "extra-section": 78,
+      "missing-section": 1
+    },
+    "historical": null,
+    "sha256": "bff724837a6826ce7b94390a077efc8a9fb835a545b2441c6845b4d08aaffcbd"
+  },
+  {
+    "slug": "arco-design-vue",
+    "paired": 73,
+    "sourceOnly": 0,
+    "targetOnly": 0,
+    "flagged": 7,
+    "errors": 1,
+    "warnings": 10,
+    "codes": {
+      "missing-literal": 2,
+      "number-mismatch": 7,
+      "empty-section": 1,
+      "extra-section": 1
+    },
+    "historical": null,
+    "sha256": "a6402191efee04bbe6763b40dae9aa1f49c77c729d2345cbd3a1111db519dd68"
+  },
+  {
+    "slug": "tdesign-vue-next",
+    "paired": 71,
+    "sourceOnly": 0,
+    "targetOnly": 11,
+    "flagged": 21,
+    "errors": 1,
+    "warnings": 47,
+    "codes": {
+      "extra-section": 29,
+      "missing-literal": 16,
+      "missing-section": 1,
+      "missing-link": 1,
+      "number-mismatch": 1
+    },
+    "historical": null,
+    "sha256": "bb051929a7d62ec0716e1e7f67d60e4c034a507c8fb7d1697a378ef58482cdab"
+  }
+]
