@@ -1,0 +1,1524 @@
+[
+  {
+    "slug": "router",
+    "file": "packages/docs/guide/index.md",
+    "target": "packages/docs/zh/guide/index.md",
+    "lines": [
+      [
+        9,
+        9
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":9,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":11,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"point","line":9,"side":"before","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"point","line":7,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":7,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"point","line":9,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":11,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/getting-started/load-balancing.md",
+    "target": "docs/zh/latest/getting-started/load-balancing.md",
+    "lines": [
+      [
+        14,
+        14
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":14,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":16,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"point","line":14,"side":"before","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"point","line":14,"side":"before","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":12,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"point","line":14,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":16,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/advanced/advanced-dependencies.md",
+    "target": "docs/zh/docs/advanced/advanced-dependencies.md",
+    "lines": [
+      [
+        59,
+        59
+      ],
+      [
+        61,
+        61
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":59,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":61,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"point","line":59,"side":"before","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"point","line":59,"side":"before","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":59,"side":"before","method":"gap","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"point","line":61,"side":"before","method":"gap","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":61,"side":"before","method":"gap","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/advanced/openapi-callbacks.md",
+    "target": "docs/zh/docs/advanced/openapi-callbacks.md",
+    "lines": [
+      [
+        77,
+        77
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":75,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":75,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/advanced/openapi-webhooks.md",
+    "target": "docs/zh/docs/advanced/openapi-webhooks.md",
+    "lines": [
+      [
+        5,
+        5
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        15,
+        15
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":3,"side":"after","method":"semantic","endLine":null,"hit":true,"alternate":true,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":5,"side":"after","method":"semantic","endLine":null,"hit":true,"alternate":true,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"point","line":3,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"point","line":3,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":3,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"point","line":13,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":15,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":11,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":13,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":13,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"point","line":13,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":15,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":11,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":13,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":13,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/advanced/settings.md",
+    "target": "docs/zh/docs/advanced/settings.md",
+    "lines": [
+      [
+        5,
+        5
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/advanced/testing-dependencies.md",
+    "target": "docs/zh/docs/advanced/testing-dependencies.md",
+    "lines": [
+      [
+        7,
+        7
+      ],
+      [
+        19,
+        19
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"point","line":19,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":21,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"point","line":19,"side":"before","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"point","line":19,"side":"before","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":17,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"point","line":19,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":21,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/advanced/websockets.md",
+    "target": "docs/zh/docs/advanced/websockets.md",
+    "lines": [
+      [
+        25,
+        21
+      ],
+      [
+        27,
+        23
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":21,"side":"before","method":"gap","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":21,"side":"before","method":"gap","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"point","line":23,"side":"before","method":"gap","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":23,"side":"before","method":"gap","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/deployment/concepts.md",
+    "target": "docs/zh/docs/deployment/concepts.md",
+    "lines": [
+      [
+        215,
+        219
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":219,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":221,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":219,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":217,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":219,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":219,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"point","line":219,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":221,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":219,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":217,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":219,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":219,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/deployment/docker.md",
+    "target": "docs/zh/docs/deployment/docker.md",
+    "lines": [
+      [
+        41,
+        41
+      ],
+      [
+        76,
+        80
+      ],
+      [
+        78,
+        82
+      ],
+      [
+        90,
+        94
+      ],
+      [
+        483,
+        471
+      ],
+      [
+        485,
+        473
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":82,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":80,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":82,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":82,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"point","line":80,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":82,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":82,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":80,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":82,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":82,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/deployment/index.md",
+    "target": "docs/zh/docs/deployment/index.md",
+    "lines": [
+      [
+        9,
+        9
+      ],
+      [
+        17,
+        17
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":9,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":11,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"range","line":9,"side":null,"method":"range","endLine":9,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"range","line":7,"side":null,"method":"range","endLine":7,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"range","line":9,"side":null,"method":"range","endLine":9,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"range","line":9,"side":null,"method":"range","endLine":9,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"point","line":17,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":19,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":17,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":15,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":17,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":17,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"point","line":9,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":11,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"range","line":9,"side":null,"method":"range","endLine":9,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"range","line":7,"side":null,"method":"range","endLine":7,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"range","line":9,"side":null,"method":"range","endLine":9,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"range","line":9,"side":null,"method":"range","endLine":9,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":17,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":15,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":17,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":17,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/history-design-future.md",
+    "target": "docs/zh/docs/history-design-future.md",
+    "lines": [
+      [
+        13,
+        13
+      ],
+      [
+        75,
+        74
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":11,"side":"after","method":"semantic","endLine":null,"hit":true,"alternate":true,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":13,"side":"after","method":"semantic","endLine":null,"hit":true,"alternate":true,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"point","line":11,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"point","line":11,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":11,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"point","line":74,"side":"before","method":"gap","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":74,"side":"before","method":"gap","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/index.md",
+    "target": "docs/zh/docs/index.md",
+    "lines": [
+      [
+        339,
+        331
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/python-types.md",
+    "target": "docs/zh/docs/python-types.md",
+    "lines": [
+      [
+        45,
+        47
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/body-multiple-params.md",
+    "target": "docs/zh/docs/tutorial/body-multiple-params.md",
+    "lines": [
+      [
+        171,
+        163
+      ],
+      [
+        173,
+        165
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":161,"side":"after","method":"semantic","endLine":null,"hit":true,"alternate":true,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":163,"side":"after","method":"semantic","endLine":null,"hit":true,"alternate":true,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":163,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":161,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":163,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":163,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"point","line":163,"side":"after","method":"semantic","endLine":null,"hit":true,"alternate":true,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":165,"side":"after","method":"semantic","endLine":null,"hit":true,"alternate":true,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"point","line":163,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"point","line":163,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":163,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":163,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":161,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":163,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":163,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/body-nested-models.md",
+    "target": "docs/zh/docs/tutorial/body-nested-models.md",
+    "lines": [
+      [
+        74,
+        64
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/body.md",
+    "target": "docs/zh/docs/tutorial/body.md",
+    "lines": [
+      [
+        5,
+        5
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":3,"side":"after","method":"semantic","endLine":null,"hit":true,"alternate":true,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":5,"side":"after","method":"semantic","endLine":null,"hit":true,"alternate":true,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":5,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":5,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":5,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":5,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":5,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":5,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/dependencies/classes-as-dependencies.md",
+    "target": "docs/zh/docs/tutorial/dependencies/classes-as-dependencies.md",
+    "lines": [
+      [
+        21,
+        21
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        66,
+        66
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":19,"side":"after","method":"semantic","endLine":null,"hit":true,"alternate":true,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":21,"side":"after","method":"semantic","endLine":null,"hit":true,"alternate":true,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"point","line":19,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"point","line":19,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":19,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"point","line":23,"side":"before","method":"gap","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":23,"side":"before","method":"gap","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/dependencies/index.md",
+    "target": "docs/zh/docs/tutorial/dependencies/index.md",
+    "lines": [
+      [
+        210,
+        172
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/dependencies/sub-dependencies.md",
+    "target": "docs/zh/docs/tutorial/dependencies/sub-dependencies.md",
+    "lines": [
+      [
+        5,
+        5
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/path-params.md",
+    "target": "docs/zh/docs/tutorial/path-params.md",
+    "lines": [
+      [
+        221,
+        213
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/response-model.md",
+    "target": "docs/zh/docs/tutorial/response-model.md",
+    "lines": [
+      [
+        98,
+        50
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":50,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":52,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"point","line":50,"side":"before","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"point","line":50,"side":"before","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"point","line":50,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":52,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/security/first-steps.md",
+    "target": "docs/zh/docs/tutorial/security/first-steps.md",
+    "lines": [
+      [
+        5,
+        5
+      ],
+      [
+        83,
+        77
+      ],
+      [
+        85,
+        79
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/security/get-current-user.md",
+    "target": "docs/zh/docs/tutorial/security/get-current-user.md",
+    "lines": [
+      [
+        87,
+        89
+      ],
+      [
+        89,
+        91
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":89,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":91,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"point","line":89,"side":"before","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"point","line":89,"side":"before","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":87,"side":"after","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":91,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":89,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":91,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":91,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"point","line":89,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":91,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":91,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":89,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":91,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":91,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/security/index.md",
+    "target": "docs/zh/docs/tutorial/security/index.md",
+    "lines": [
+      [
+        23,
+        23
+      ],
+      [
+        67,
+        67
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":23,"side":"before","method":"position","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":true,"applied":true,"writableHit":true,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":23,"side":"before","method":"position","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":true,"applied":true,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"point","line":67,"side":"before","method":"position","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":true,"applied":true,"writableHit":true,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"point","line":67,"side":"before","method":"position","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":true,"applied":true,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/security/oauth2-jwt.md",
+    "target": "docs/zh/docs/tutorial/security/oauth2-jwt.md",
+    "lines": [
+      [
+        71,
+        69
+      ],
+      [
+        151,
+        149
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":147,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":147,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/security/simple-oauth2.md",
+    "target": "docs/zh/docs/tutorial/security/simple-oauth2.md",
+    "lines": [
+      [
+        179,
+        179
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/virtual-environments.md",
+    "target": "docs/zh/docs/virtual-environments.md",
+    "lines": [
+      [
+        15,
+        15
+      ]
+    ],
+    "firstRun": [
+      {
+        "missing": {"kind":"point","line":15,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":17,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":15,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":13,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":15,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":15,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"point","line":15,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":17,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":15,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":13,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":15,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":15,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/advanced/dataclasses.md",
+    "target": "docs/zh/docs/advanced/dataclasses.md",
+    "holdout": true,
+    "lines": [
+      [
+        25,
+        25
+      ]
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/advanced/events.md",
+    "target": "docs/zh/docs/advanced/events.md",
+    "holdout": true,
+    "lines": [
+      [
+        17,
+        17
+      ]
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/advanced/generate-clients.md",
+    "target": "docs/zh/docs/advanced/generate-clients.md",
+    "holdout": true,
+    "lines": [
+      [
+        257,
+        233
+      ]
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/advanced/security/oauth2-scopes.md",
+    "target": "docs/zh/docs/advanced/security/oauth2-scopes.md",
+    "holdout": true,
+    "lines": [
+      [
+        35,
+        35
+      ]
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"point","line":35,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"point","line":37,"side":"before","method":"semantic","endLine":null,"hit":true,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"point","line":35,"side":"before","method":"semantic","endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/async.md",
+    "target": "docs/zh/docs/async.md",
+    "holdout": true,
+    "lines": [
+      [
+        240,
+        240
+      ],
+      [
+        248,
+        248
+      ]
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      },
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/deployment/https.md",
+    "target": "docs/zh/docs/deployment/https.md",
+    "holdout": true,
+    "lines": [
+      [
+        180,
+        181
+      ]
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/features.md",
+    "target": "docs/zh/docs/features.md",
+    "holdout": true,
+    "lines": [
+      [
+        186,
+        191
+      ]
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":191,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":189,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":191,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":191,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/bigger-applications.md",
+    "target": "docs/zh/docs/tutorial/bigger-applications.md",
+    "holdout": true,
+    "lines": [
+      [
+        455,
+        429
+      ]
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/handling-errors.md",
+    "target": "docs/zh/docs/tutorial/handling-errors.md",
+    "holdout": true,
+    "lines": [
+      [
+        76,
+        78
+      ]
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/query-params.md",
+    "target": "docs/zh/docs/tutorial/query-params.md",
+    "holdout": true,
+    "lines": [
+      [
+        117,
+        126
+      ]
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  },
+  {
+    "slug": "ant-design-mobile",
+    "file": "src/components/number-keyboard/index.en.md",
+    "target": "src/components/number-keyboard/index.zh.md",
+    "holdout": true,
+    "lines": [
+      [
+        9,
+        9
+      ]
+    ],
+    "frozenRun": [
+      {
+        "missing": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "annotated": {"kind":"none","line":null,"side":null,"method":null,"endLine":null,"hit":false,"alternate":false,"existingHit":false,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "complete": {"kind":"existing","line":9,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "left": {"kind":"existing","line":7,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "right": {"kind":"existing","line":9,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false},
+        "occupied": {"kind":"existing","line":9,"side":null,"method":"existing","endLine":null,"hit":false,"alternate":false,"existingHit":true,"eligible":false,"applied":false,"writableHit":false,"extra":false}
+      }
+    ]
+  }
+]

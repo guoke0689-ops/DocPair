@@ -1,0 +1,238 @@
+[
+  {
+    "slug": "vitepress164",
+    "file": "docs/en/guide/markdown.md",
+    "line": 228,
+    "side": "before",
+    "verdict": "supported",
+    "note": "容器属性小节及演示共 8 块，接在自定义标签示例之后、原始容器小节之前。新中文在此仍缺该小节。"
+  },
+  {
+    "slug": "vitepress164",
+    "file": "docs/en/guide/routing.md",
+    "line": 201,
+    "side": "before",
+    "verdict": "supported",
+    "note": "函数式路径重写的说明和示例位于路径编译说明之后、相对链接警告之前。旧译第 201 行正是警告起点。"
+  },
+  {
+    "slug": "vitepress164",
+    "file": "docs/en/guide/using-vue.md",
+    "line": 256,
+    "side": "after",
+    "verdict": "supported",
+    "note": "旧英、旧中都以样式结束标签收尾。新版英文在其后追加编辑器补全小节，11 块共用文末边界，中文快照未更新。"
+  },
+  {
+    "slug": "vitepress164",
+    "file": "docs/en/reference/default-theme-config.md",
+    "line": 447,
+    "side": "before",
+    "verdict": "supported",
+    "note": "跳到正文的标签配置新增在语言菜单与外链图标两项之间。旧译第 447 行是后一项的标题。"
+  },
+  {
+    "slug": "router",
+    "file": "packages/docs/guide/advanced/data-fetching.md",
+    "line": 17,
+    "side": "before",
+    "verdict": "supported",
+    "note": "旧译以模板和请求脚本两个示例开始，新英文将它们合为后一个选项，并在其前新增组合式写法。新中文第 19 行印证顺序，分组仍需重排。",
+    "followup": {
+      "line": 19,
+      "status": "present"
+    }
+  },
+  {
+    "slug": "router",
+    "file": "packages/docs/guide/advanced/extending-router-link.md",
+    "line": 12,
+    "side": "before",
+    "verdict": "supported",
+    "note": "旧译链接组件的选项式脚本与模板可辨认。新中文在对应代码前添加组合式版本，同时重排原示例内部结构。",
+    "followup": {
+      "line": 14,
+      "status": "present"
+    }
+  },
+  {
+    "slug": "router",
+    "file": "packages/docs/guide/essentials/dynamic-matching.md",
+    "line": 62,
+    "side": "before",
+    "verdict": "supported",
+    "note": "旧译这里用实例方法监听参数。新中文先列组合式监听，再保留实例写法，与原例之前的参考点一致。",
+    "followup": {
+      "line": 65,
+      "status": "present"
+    }
+  },
+  {
+    "slug": "router",
+    "file": "packages/docs/guide/essentials/dynamic-matching.md",
+    "line": 78,
+    "side": "before",
+    "verdict": "supported",
+    "note": "旧译在导航守卫提示后展示组件内守卫。新版加入组合式守卫作为前一选项，区别于上方的监听示例。",
+    "followup": {
+      "line": 99,
+      "status": "present"
+    }
+  },
+  {
+    "slug": "router",
+    "file": "packages/docs/guide/essentials/route-matching-syntax.md",
+    "line": 115,
+    "side": "after",
+    "verdict": "supported",
+    "note": "可选路由参数的补充规则、示例和演练链接位于原有限制说明后、调试小节前。中文快照未更新。"
+  },
+  {
+    "slug": "router",
+    "file": "packages/docs/guide/migration/index.md",
+    "line": 441,
+    "side": "before",
+    "verdict": "supported",
+    "note": "路由属性编码与 TypeScript 两节在旧译中相邻，新增回调变更位于两节之间。新中文第 448 行仍直接进入类型变更，缺少回调小节。",
+    "followup": {
+      "line": 448,
+      "status": "missing"
+    }
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/admin-api.md",
+    "line": 885,
+    "side": "before",
+    "verdict": "supported",
+    "note": "消费者与上游之间的凭证章节原有 4 块定位。新增 5 块为请求参数表及使用示例，均属同一位置。新中文第 885 行开节，第 904 行有参数表，第 925 行起列示例。",
+    "followup": {
+      "line": 904,
+      "status": "present"
+    }
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/admin-api.md",
+    "line": 1511,
+    "side": "before",
+    "verdict": "supported",
+    "note": "旧译的 Vault 示例紧邻应答参数。新中文在两者之间补充两个云服务商的配置、请求与响应，第 1575、1619 行分别开节。",
+    "followup": {
+      "line": 1575,
+      "status": "present"
+    }
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/control-api.md",
+    "line": 236,
+    "side": "after",
+    "verdict": "supported",
+    "note": "旧译止于插件元数据接口的响应示例，原文末尾还有未译的重载接口。新增的两个发现接口可排在译文末尾，需预留前者顺序。新中文未变。",
+    "followup": {
+      "line": 236,
+      "status": "missing"
+    }
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/plugins/limit-conn.md",
+    "line": 27,
+    "side": "after",
+    "verdict": "supported",
+    "note": "HTML 元数据。旧译第 27 行结束许可注释，新中文在其后、插件简介前加入并发限制页的规范链接。"
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/plugins/limit-count.md",
+    "line": 28,
+    "side": "after",
+    "verdict": "supported",
+    "note": "HTML 元数据。中文许可注释比英文晚一行结束。新中文第 30 行起的规范链接块印证第 28 行之后的位置。"
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/plugins/opentelemetry.md",
+    "line": 28,
+    "side": "after",
+    "verdict": "supported",
+    "note": "HTML 元数据。追踪插件页的规范链接位于许可注释结束处与简介标题之间。新中文第 30 行开始该块。"
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/plugins/opentelemetry.md",
+    "line": 36,
+    "side": "before",
+    "verdict": "supported",
+    "note": "配置小节位于简介与属性表之间，新中文第 38 行也在此开节。6 个定位项共用边界，夹在其中的命令另行核对。"
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/plugins/prometheus.md",
+    "line": 28,
+    "side": "after",
+    "verdict": "supported",
+    "note": "HTML 元数据。许可注释在中英两页均于第 28 行结束，两份新快照均在下一空隙补充监控插件规范链接。"
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/plugins/proxy-cache.md",
+    "line": 27,
+    "side": "after",
+    "verdict": "supported",
+    "note": "HTML 元数据。缓存插件页旧中文许可注释末行与旧英文不同，新中文第 29 行在简介之前加入规范链接。"
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/plugins/proxy-mirror.md",
+    "line": 27,
+    "side": "after",
+    "verdict": "supported",
+    "note": "HTML 元数据。镜像插件页的规范链接应放在旧中文第 27 行的注释结束符外。新中文已在简介前插入。"
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/plugins/public-api.md",
+    "line": 27,
+    "side": "after",
+    "verdict": "supported",
+    "note": "HTML 元数据。旧中文注释结束与第一个正文标题之间原为空白，新中文在该处加入公开接口插件的规范链接。"
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/plugins/real-ip.md",
+    "line": 28,
+    "side": "after",
+    "verdict": "supported",
+    "note": "HTML 元数据。客户端地址插件的规范链接在新中英文均始于第 30 行，对应旧译第 28 行注释结束之后。"
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/plugins/zipkin.md",
+    "line": 28,
+    "side": "after",
+    "verdict": "supported",
+    "note": "HTML 元数据。许可注释只有空格变化，旧译注释结束后即为简介。新中文第 30 行在此插入规范链接。",
+    "followup": {
+      "line": 30,
+      "status": "present"
+    }
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/plugins/zipkin.md",
+    "line": 36,
+    "side": "before",
+    "verdict": "supported",
+    "note": "静态配置小节在兼容性说明与属性表之间，新中文第 40 行也从这里开节。4 个定位项共用边界，节内另有一段未计入。"
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/terminology/secret.md",
+    "line": 193,
+    "side": "after",
+    "verdict": "supported",
+    "note": "原有密钥库示例在旧中文第 193 行收尾。新增的 AWS 与 GCP 两节连续追加，38 块共用一个文末边界。新中文第 197、300 行依次开节。"
+  }
+]

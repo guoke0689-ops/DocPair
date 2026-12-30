@@ -1,0 +1,230 @@
+[
+  {
+    "slug": "vitepress164",
+    "file": "docs/en/guide/getting-started.md",
+    "target": "docs/zh/guide/getting-started.md",
+    "lines": [
+      [
+        113,
+        113
+      ],
+      [
+        135,
+        135
+      ],
+      [
+        139,
+        139
+      ]
+    ]
+  },
+  {
+    "slug": "router",
+    "file": "packages/docs/guide/advanced/dynamic-routing.md",
+    "target": "packages/docs/zh/guide/advanced/dynamic-routing.md",
+    "lines": [
+      [
+        8,
+        8
+      ],
+      [
+        41,
+        41
+      ],
+      [
+        86,
+        86
+      ]
+    ]
+  },
+  {
+    "slug": "apisix",
+    "file": "docs/en/latest/plugins/prometheus.md",
+    "target": "docs/zh/latest/plugins/prometheus.md",
+    "lines": [
+      [
+        36,
+        36
+      ],
+      [
+        89,
+        89
+      ],
+      [
+        122,
+        122
+      ]
+    ]
+  },
+  {
+    "slug": "fastapi",
+    "file": "docs/en/docs/tutorial/sql-databases.md",
+    "target": "docs/zh/docs/tutorial/sql-databases.md",
+    "lines": [
+      [
+        3,
+        3
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        23,
+        23
+      ]
+    ]
+  },
+  {
+    "slug": "pinia",
+    "file": "packages/docs/core-concepts/state.md",
+    "target": "packages/docs/zh/core-concepts/state.md",
+    "lines": [
+      [
+        13,
+        13
+      ],
+      [
+        35,
+        35
+      ],
+      [
+        88,
+        88
+      ]
+    ]
+  },
+  {
+    "slug": "tauri-docs",
+    "file": "src/content/docs/plugin/updater.mdx",
+    "target": "src/content/docs/zh-cn/plugin/updater.mdx",
+    "lines": [
+      [
+        17,
+        16
+      ],
+      [
+        84,
+        84
+      ],
+      [
+        91,
+        91
+      ]
+    ]
+  },
+  {
+    "slug": "ant-design",
+    "file": "components/button/index.en-US.md",
+    "target": "components/button/index.zh-CN.md",
+    "lines": [
+      [
+        16,
+        17
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        21,
+        22
+      ]
+    ]
+  },
+  {
+    "slug": "ant-design-vue",
+    "file": "components/layout/index.en-US.md",
+    "target": "components/layout/index.zh-CN.md",
+    "lines": [
+      [
+        16,
+        17
+      ],
+      [
+        27,
+        28
+      ],
+      [
+        28,
+        29
+      ]
+    ]
+  },
+  {
+    "slug": "ant-design-mobile",
+    "file": "src/components/infinite-scroll/index.en.md",
+    "target": "src/components/infinite-scroll/index.zh.md",
+    "lines": [
+      [
+        3,
+        3
+      ],
+      [
+        48,
+        48
+      ],
+      [
+        74,
+        74
+      ]
+    ]
+  },
+  {
+    "slug": "vant",
+    "file": "packages/vant/src/toast/README.md",
+    "target": "packages/vant/src/toast/README.zh-CN.md",
+    "lines": [
+      [
+        45,
+        45
+      ],
+      [
+        58,
+        58
+      ],
+      [
+        97,
+        99
+      ]
+    ]
+  },
+  {
+    "slug": "arco-design-vue",
+    "file": "packages/web-vue/components/select/README.en-US.md",
+    "target": "packages/web-vue/components/select/README.zh-CN.md",
+    "lines": [
+      [
+        205,
+        203
+      ],
+      [
+        206,
+        204
+      ],
+      [
+        250,
+        248
+      ]
+    ]
+  },
+  {
+    "slug": "tdesign-vue-next",
+    "file": "packages/components/icon/icon.en-US.md",
+    "target": "packages/components/icon/icon.md",
+    "lines": [
+      [
+        9,
+        10
+      ],
+      [
+        26,
+        32
+      ],
+      [
+        45,
+        50
+      ]
+    ]
+  }
+]

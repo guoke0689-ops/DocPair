@@ -1,0 +1,162 @@
+{
+  "fingerprint": "e7abfca04ddddf8689ca8caac274da57e61aa3ad75c8847fa64df40bfe781a9a",
+  "all": {
+    "total": 1006,
+    "exact": 980,
+    "paragraph": 598,
+    "empty": 4,
+    "mergeControls": 258,
+    "mergeFlags": 0
+  },
+  "projects": [
+    {
+      "slug": "vitepress164",
+      "total": 81,
+      "exact": 81,
+      "paragraph": 60,
+      "empty": 0,
+      "mergeControls": 13,
+      "mergeFlags": 0
+    },
+    {
+      "slug": "router",
+      "total": 63,
+      "exact": 63,
+      "paragraph": 43,
+      "empty": 0,
+      "mergeControls": 12,
+      "mergeFlags": 0
+    },
+    {
+      "slug": "apisix",
+      "total": 234,
+      "exact": 223,
+      "paragraph": 154,
+      "empty": 1,
+      "mergeControls": 78,
+      "mergeFlags": 0
+    },
+    {
+      "slug": "fastapi",
+      "total": 213,
+      "exact": 207,
+      "paragraph": 159,
+      "empty": 1,
+      "mergeControls": 109,
+      "mergeFlags": 0
+    },
+    {
+      "slug": "pinia",
+      "total": 14,
+      "exact": 14,
+      "paragraph": 12,
+      "empty": 0,
+      "mergeControls": 2,
+      "mergeFlags": 0
+    },
+    {
+      "slug": "tauri-docs",
+      "total": 51,
+      "exact": 51,
+      "paragraph": 34,
+      "empty": 0,
+      "mergeControls": 25,
+      "mergeFlags": 0
+    },
+    {
+      "slug": "ant-design",
+      "total": 118,
+      "exact": 115,
+      "paragraph": 48,
+      "empty": 1,
+      "mergeControls": 3,
+      "mergeFlags": 0
+    },
+    {
+      "slug": "ant-design-vue",
+      "total": 40,
+      "exact": 37,
+      "paragraph": 22,
+      "empty": 0,
+      "mergeControls": 3,
+      "mergeFlags": 0
+    },
+    {
+      "slug": "ant-design-mobile",
+      "total": 65,
+      "exact": 64,
+      "paragraph": 40,
+      "empty": 1,
+      "mergeControls": 10,
+      "mergeFlags": 0
+    },
+    {
+      "slug": "vant",
+      "total": 122,
+      "exact": 120,
+      "paragraph": 25,
+      "empty": 0,
+      "mergeControls": 3,
+      "mergeFlags": 0
+    },
+    {
+      "slug": "arco-design-vue",
+      "total": 4,
+      "exact": 4,
+      "paragraph": 1,
+      "empty": 0,
+      "mergeControls": 0,
+      "mergeFlags": 0
+    },
+    {
+      "slug": "tdesign-vue-next",
+      "total": 1,
+      "exact": 1,
+      "paragraph": 0,
+      "empty": 0,
+      "mergeControls": 0,
+      "mergeFlags": 0
+    }
+  ],
+  "plain": {
+    "fingerprint": "b27dde6af9b1dbc2c4bbaf7844b940313f9d42380b9c0ba0360b371537463bcb",
+    "summary": {
+      "missing": {
+        "total": 48,
+        "exact": 48,
+        "wrong": 0,
+        "silent": 0
+      },
+      "note": {
+        "total": 48,
+        "exact": 47,
+        "wrong": 0,
+        "silent": 1
+      },
+      "mergedLeft": {
+        "total": 48,
+        "exact": 0,
+        "wrong": 0,
+        "silent": 48
+      },
+      "mergedRight": {
+        "total": 48,
+        "exact": 0,
+        "wrong": 0,
+        "silent": 48
+      },
+      "missingRight": {
+        "total": 48,
+        "exact": 43,
+        "wrong": 0,
+        "silent": 5
+      },
+      "translated": {
+        "total": 48,
+        "exact": 0,
+        "wrong": 0,
+        "silent": 48
+      }
+    }
+  }
+}

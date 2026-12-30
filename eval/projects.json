@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "vitepress164",
+    "repo": "vuejs/vitepress",
+    "commit": "1fc537b78cda287fa23c1129a815ad9455fd8106",
+    "src": "docs/en",
+    "dst": "docs/zh",
+    "en": "",
+    "zh": "",
+    "prior": "vitepress-prior",
+    "priorCommit": "78c4d3dda085f31912578237dfbe7b1c62f48859"
+  },
+  {
+    "slug": "router",
+    "repo": "vuejs/router",
+    "commit": "2d0a79def756db3284fc848098d6fec81ac893a4",
+    "src": "packages/docs/guide",
+    "dst": "packages/docs/zh/guide",
+    "en": "",
+    "zh": "",
+    "prior": "router-prior",
+    "priorCommit": "13303bd025c1643685cb6f24776edeaebbbe7277"
+  },
+  {
+    "slug": "apisix",
+    "repo": "apache/apisix",
+    "commit": "75d94c051fc940a174fbdba4ce0588c13fecf864",
+    "src": "docs/en/latest",
+    "dst": "docs/zh/latest",
+    "en": "",
+    "zh": "",
+    "prior": "apisix-prior",
+    "priorCommit": "45aa74718b8cc3e9ef818ccb17af9a9861719d19"
+  },
+  {
+    "slug": "fastapi",
+    "repo": "fastapi/fastapi",
+    "commit": "628c34e0cae200564d191c95d7edea78c88c4b5e",
+    "src": "docs/en/docs",
+    "dst": "docs/zh/docs",
+    "en": "",
+    "zh": ""
+  },
+  {
+    "slug": "pinia",
+    "repo": "vuejs/pinia",
+    "commit": "2c2bb54f2c353b8451c3da053366019b685313a7",
+    "src": "packages/docs/core-concepts",
+    "dst": "packages/docs/zh/core-concepts",
+    "en": "",
+    "zh": ""
+  },
+  {
+    "slug": "tauri-docs",
+    "repo": "tauri-apps/tauri-docs",
+    "commit": "12ed333c6a2042c3b64cc2cf85cfa0d11da8ae33",
+    "src": "src/content/docs/plugin",
+    "dst": "src/content/docs/zh-cn/plugin",
+    "en": "",
+    "zh": ""
+  },
+  {
+    "slug": "ant-design",
+    "repo": "ant-design/ant-design",
+    "commit": "d2b1f878c2579e65858523ff07b9876d2b2b3e58",
+    "src": "components",
+    "dst": "components",
+    "en": "index.en-US.md",
+    "zh": "index.zh-CN.md"
+  },
+  {
+    "slug": "ant-design-vue",
+    "repo": "vueComponent/ant-design-vue",
+    "commit": "4a37016f4e3f829838b2e2b3cd128af220d67be8",
+    "src": "components",
+    "dst": "components",
+    "en": "index.en-US.md",
+    "zh": "index.zh-CN.md"
+  },
+  {
+    "slug": "ant-design-mobile",
+    "repo": "ant-design/ant-design-mobile",
+    "commit": "2c73565d4437eee0be13c14c218088f78f7145c3",
+    "src": "src/components",
+    "dst": "src/components",
+    "en": "index.en.md",
+    "zh": "index.zh.md"
+  },
+  {
+    "slug": "vant",
+    "repo": "youzan/vant",
+    "commit": "bc04c3cd9ebcf93e506926efd3860945a6a6c8f4",
+    "src": "packages/vant/src",
+    "dst": "packages/vant/src",
+    "en": "README.md",
+    "zh": "README.zh-CN.md"
+  },
+  {
+    "slug": "arco-design-vue",
+    "repo": "arco-design/arco-design-vue",
+    "commit": "132847cb67fb7d9af549c196a8cea0cd9784a0d4",
+    "src": "packages/web-vue/components",
+    "dst": "packages/web-vue/components",
+    "en": "README.en-US.md",
+    "zh": "README.zh-CN.md"
+  },
+  {
+    "slug": "tdesign-vue-next",
+    "repo": "Tencent/tdesign-vue-next",
+    "commit": "58e536a0637f594b81837ed9905559bd8313625c",
+    "src": "packages/components",
+    "dst": "packages/components",
+    "en": ".en-US.md",
+    "zh": ".md"
+  }
+]

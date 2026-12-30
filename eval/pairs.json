@@ -1,0 +1,98 @@
+[
+  {
+    "id":"en-01", "sourceLang":"en", "reviewNeeded":true,
+    "source":"# 1. Import\nPick a folder.\n\n# 2. Verify\nCheck the row count.\n\n# 3. Publish\nShare the link.",
+    "target":"# 1. 导入\n选择一个文件夹。\n\n# 3. 发布\n分享链接。",
+    "reason":"第二节核对行数的步骤整节缺失。"
+  },
+  {
+    "id":"en-02", "sourceLang":"en", "reviewNeeded":false,
+    "source":"## Save {#save}\nName the file.\n\nChoose a folder for the copy.",
+    "target":"## 副本存放位置 {#save}\n给文件命名，并选择存放副本的文件夹。",
+    "reason":"合并两段后仍保留命名和选择文件夹两项要求。"
+  },
+  {
+    "id":"en-03", "sourceLang":"en", "reviewNeeded":true,
+    "source":"## Save {#save}\nName the file.\n\nChoose a folder for the copy.",
+    "target":"## 副本存放位置 {#save}\n请为保存的文件副本指定一个文件名称。",
+    "reason":"译文与完整译文正文等长，却漏了选择文件夹的要求。"
+  },
+  {
+    "id":"en-04", "sourceLang":"en", "reviewNeeded":false,
+    "source":"## Preview\nRun the command below.\n\n~~~sh\nexport LABEL='Open the next preview window'\n~~~",
+    "target":"## 预览\n运行下列命令。\n\n~~~sh\nexport LABEL='Open the next preview window'\n~~~",
+    "reason":"保留示例命令及其字面量，说明文字已翻译。"
+  },
+  {
+    "id":"en-05", "sourceLang":"en", "reviewNeeded":true,
+    "source":"## Filters\nSelect a date.\nClear the filter before exporting.",
+    "target":"## 筛选器\n选择日期。\nClear the filter before exporting.",
+    "reason":"导出前清除筛选器的整行说明仍为英文。"
+  },
+  {
+    "id":"en-06", "sourceLang":"en", "reviewNeeded":false,
+    "source":"# Tools\nSupported tools follow.\n\n- Git, Node.js, Python, SQLite",
+    "target":"# 工具\n支持以下工具。\n\n- Git, Node.js, Python, SQLite",
+    "reason":"技术产品名列表应保留原名。"
+  },
+  {
+    "id":"en-07", "sourceLang":"en", "reviewNeeded":true,
+    "source":"## Undo {#undo}\nPress Escape to cancel the change.",
+    "target":"## 撤销 {#undo}\n<!-- pending -->",
+    "reason":"只剩标题和隐藏注释，撤销操作未翻译。"
+  },
+  {
+    "id":"en-08", "sourceLang":"en", "reviewNeeded":false,
+    "source":"# View\n## Zoom\nUse the slider.",
+    "target":"# 视图\n**缩放**\n\n使用滑块调整。",
+    "reason":"小标题改成粗体，信息完整。本评测不要求排版一致。"
+  },
+  {
+    "id":"zh-01", "sourceLang":"zh", "reviewNeeded":false,
+    "source":"# 1. 草稿\n先在本地保存。\n\n# 2. 审阅\n请同事核对。",
+    "target":"# 1. Draft\nSave locally first.\n\n# 2. Review\nAsk a colleague to check.",
+    "reason":"两个编号步骤均保留。"
+  },
+  {
+    "id":"zh-02", "sourceLang":"zh", "reviewNeeded":true,
+    "source":"## 下载 {#download}\n选择系统版本。\n\n## 校验 {#verify}\n比对文件大小。",
+    "target":"## Download {#download}\nChoose your operating system version.",
+    "reason":"遗漏了校验章节和文件大小比对步骤。"
+  },
+  {
+    "id":"zh-03", "sourceLang":"zh", "reviewNeeded":false,
+    "source":"## 同步\n先连接网络。\n\n同步结束后关闭窗口。",
+    "target":"## Sync\nConnect to the network first and close the window when the sync finishes.",
+    "reason":"两个自然段合并后，先后顺序与动作均准确。"
+  },
+  {
+    "id":"zh-04", "sourceLang":"zh", "reviewNeeded":true,
+    "source":"## 同步\n先连接网络。\n\n同步结束后关闭窗口。",
+    "target":"## Sync\nWhen the synchronization process has finished, close the existing window.",
+    "reason":"译文与完整版本的正文等长，省略了先联网的前提。"
+  },
+  {
+    "id":"zh-05", "sourceLang":"zh", "reviewNeeded":false,
+    "source":"## 列表 {#list}\n输入 `list --all`。\n\n## 退出 {#exit}\n输入 `exit`。",
+    "target":"## Exit {#exit}\nType `exit`.\n\n## List {#list}\nType `list --all`.",
+    "reason":"独立命令的介绍顺序调整，锚点和命令内容完整。"
+  },
+  {
+    "id":"zh-06", "sourceLang":"zh", "reviewNeeded":true,
+    "source":"## 打印\n确认页码范围。\n点击打印。",
+    "target":"## Printing\n确认页码范围。\nClick Print.",
+    "reason":"确认页码范围的提示尚未翻译。"
+  },
+  {
+    "id":"zh-07", "sourceLang":"zh", "reviewNeeded":false,
+    "source":"## 日期格式\n请按示例填写。\n\n~~~text\n2026-03-08\n~~~",
+    "target":"## Date format\nFollow this example.\n\n~~~text\n2026-03-08\n~~~",
+    "reason":"日期示例应原样保留。"
+  },
+  {
+    "id":"zh-08", "sourceLang":"zh", "reviewNeeded":true,
+    "source":"## 重试\n等待三秒后再试。",
+    "target":"## Retry\n",
+    "reason":"标题下缺少等待三秒的说明。"
+  }
+]
