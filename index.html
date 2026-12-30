@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>DocPair · 文档翻译审查</title>
+  <link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16V9m5 7V5m5 11v-4"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M4 5q4-2 8 0 4-2 8 0v15q-4-2-8 0-4-2-8 0zM12 5v15"/></symbol>
+  <symbol id="stars" viewBox="0 0 24 24"><path d="m9 6 2.3 5.7L17 14l-5.7 2.3L9 22l-2.3-5.7L1 14l5.7-2.3zM18 2v7m-3.5-3.5h7"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v4M12 14v4"/></symbol>
+  <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.3 9a2.8 2.8 0 0 1 5.4 1c0 2.2-2.7 2-2.7 4M12 17h.01"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 12h8m-8 4h6"/></symbol>
+  <symbol id="folder" viewBox="0 0 24 24"><path d="M3 9h18v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5l3 3h6a2 2 0 0 1 2 2"/></symbol>
+  <symbol id="upload" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></symbol>
+  <symbol id="swap" viewBox="0 0 24 24"><path d="M3 8h17l-4-4M21 16H4l4 4"/></symbol>
+  <symbol id="sample" viewBox="0 0 24 24"><path d="M3 7v5h5m-5 0a9 9 0 1 1 2 6M12 7v5l3 2"/></symbol>
+  <symbol id="erase" viewBox="0 0 24 24"><path d="M3 6h18M6 6l1 14h10l1-14M9 6V3h6v4m-5 4v6m4-6v6"/></symbol>
+  <symbol id="scan" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v4M3 16v4a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3M7 12l3 3 7-7"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="error" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5M12 16.5h.01"/></symbol>
+  <symbol id="warning" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0l8 14a1.8 1.8 0 0 1-1.6 2.7H3.9A1.8 1.8 0 0 1 2.3 18zM12 9v4m0 4h.01"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+</svg>
+<header><div class="wrap bar">
+  <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true" width="35" height="35"><rect x="1" y="1" width="34" height="34" rx="10" fill="#3259d9"/><path d="M7.5 9.5h7A3.5 3.5 0 0 1 18 13v14a7 7 0 0 0-4-1.5H7.5z" fill="#fff"/><path d="M28.5 9.5h-7A3.5 3.5 0 0 0 18 13v14a7 7 0 0 1 4-1.5h6.5z" fill="#a8d7ff"/><path d="M10 15.5h5m-5 4h3m7.5-2 2.2 2.5 3.7-5" fill="none" stroke="#3259d9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>DocPair</div>
+  <div class="cluster">
+    <span class="local"><svg class="icon"><use href="#lock"/></svg>仅本地处理</span>
+    <button id="localeBtn" class="bare" lang="en">English</button>
+    <button id="helpBtn" class="bare"><svg class="icon"><use href="#help"/></svg>使用说明</button>
+  </div>
+</div></header>
+<main class="wrap">
+  <nav class="deskNav" aria-label="工作区">
+    <button id="reviewBtn" aria-pressed="true"><svg class="icon"><use href="#doc"/></svg>文档审查</button>
+    <button id="deltaBtn" aria-pressed="false"><svg class="icon"><use href="#swap"/></svg>增量翻译</button>
+    <button id="statsBtn" aria-pressed="false"><svg class="icon"><use href="#chart"/></svg>项目概览</button>
+    <span></span>
+    <button id="termsBtn"><svg class="icon"><use href="#book"/></svg>术语表</button>
+    <button id="aiBtn"><svg class="icon"><use href="#stars"/></svg>模型审查</button>
+  </nav>
+  <section id="deltaArea" hidden></section>
+  <section id="dashboard" hidden></section>
+  <div id="editorArea">
+  <div class="intro">
+    <div><h1>文档翻译审查</h1><p>核对 Markdown 中的关键语义、术语与技术细节。</p></div>
+    <div class="switch" aria-label="检查方式" role="group">
+      <button id="textMode" aria-pressed="true"><svg class="icon"><use href="#doc"/></svg>文本对比</button>
+      <button id="dirMode" aria-pressed="false"><svg class="icon"><use href="#folder"/></svg>目录对比</button>
+    </div>
+  </div>
+  <section class="pair" aria-label="文档输入">
+    <div class="panel" id="left"></div>
+    <button id="swapBtn" aria-label="交换原文和译文及语言" title="交换原文与译文"><svg class="icon"><use href="#swap"/></svg></button>
+    <div class="panel" id="right"></div>
+  </section>
+  <div class="actions">
+    <div class="cluster">
+      <button id="meaningBtn" class="bare"><svg class="icon"><use href="#scan"/></svg>语义示例</button>
+      <button id="sampleBtn" class="bare"><svg class="icon"><use href="#sample"/></svg>章节示例</button>
+      <button id="techBtn" class="bare"><svg class="icon"><use href="#doc"/></svg>技术示例</button>
+      <button id="clearBtn" class="bare"><svg class="icon"><use href="#erase"/></svg>清空</button>
+      <button id="undoBtn" class="bare" hidden>撤销替换</button>
+      <span class="tag" id="sampleTag">示例数据</span>
+    </div>
+    <button class="primary" id="checkBtn"><svg class="icon"><use href="#scan"/></svg>开始检查<kbd id="shortcut">Ctrl ↵</kbd></button>
+  </div>
+  <p id="notice" role="alert" hidden></p>
+  <section class="report" aria-labelledby="reportTitle">
+    <div class="result-head">
+      <h2 id="reportTitle">检查结果</h2>
+      <div id="filters" class="cluster" role="group" aria-label="按级别筛选"></div>
+      <button id="saveBtn" class="bare"><svg class="icon"><use href="#download"/></svg>导出报告</button>
+    </div>
+    <div id="searchBox" hidden><input type="search" id="search" autocomplete="off" placeholder="按文件名、标题或标记筛选" aria-label="按文件名、标题或标记筛选"><span id="matches"></span></div>
+    <div id="summary" class="sr" role="status"></div>
+    <div id="records"></div>
+    <div id="pager" class="cluster" hidden><button id="prev">上一页</button><span id="page"></span><button id="nextPage">下一页</button></div>
+  </section>
+  </div>
+  <footer><span id="footnote"></span><span>DocPair 6.0.0</span></footer>
+</main>
+<dialog id="dialog" aria-labelledby="modalHeading">
+  <div class="dialogHead"><h2 id="modalHeading">使用说明</h2><button class="bare" id="closeBtn" aria-label="关闭"><svg class="icon"><use href="#close"/></svg></button></div>
+  <div id="modalBody"></div>
+</dialog>
+<template id="instructions">
+  <h3>1　选择方向和文档</h3>
+  <p>默认从英文检查中文。用两栏中间的箭头交换文档与语言。文本模式可粘贴内容或打开本地文件；目录模式请分别选择两个语言根目录，工具按相同的相对路径配对，区分大小写。</p>
+  <h3>2　检查并定位</h3>
+  <p>点击“开始检查”，或按 Ctrl / ⌘ + Enter。点击一条结果定位原文或译文，也可以导出完整的 Markdown 报告。修改内容后请重新检查。文本模式可下载当前译文副本。导出报告包含未筛选的完整结果。清空、导入或载入示例覆盖了自己的内容时，可在下次编辑前点“撤销替换”。</p>
+  <h3>3　减少误报</h3>
+  <p>推荐在两种语言的对应标题后添加相同的锚点，如 <code>## Install {#install}</code> 和 <code>## 安装 {#install}</code>。也可以保留章节编号。没有这些标记时，缺失位置可能是估计值。</p>
+  <p>数字、链接及行内代码的变化会标为需复核项。单位换算或本地化链接可能合理，请人工判断。结构一致也可能漏掉关键条件。</p>
+  <h3>4　复核建议与变更</h3>
+  <p>语言下拉框可选择六种语言。中英检查额外识别部分否定和条件风险。术语表按翻译方向生效。点击带有建议的结果，核对前后文本后再采纳。修改只作用于编辑器，请下载副本。项目概览可导入多仓库同步报告和统计记录。模型审查只读取经过校验的命令行报告，本页不会索取密钥。</p>
+  <h3>5　增量翻译</h3>
+  <p>输入旧原文、新原文和当前译文，点“比较版本”。可手写译文或导入来自 docpair-delta 的拟稿报告。确认每段后再下载。修改输入会重置采纳状态。补丁路径从仓库根目录算起，请先用 git apply --check 验证。删除和复杂段落需另行复核。</p>
+  <h3>文件与隐私</h3>
+  <p>支持 UTF-8 的 .md、.mdx、.markdown 文件。网页一次最多读入每侧 500 个文件、合计 12 MiB，单文件不超过 1 MiB。较大项目请用命令行版。目录选择器若提示上传，是浏览器的文件授权提示。本工具没有联网功能，不会写回文件。关页后不保留内容，导出的报告含路径、标题和匹配标记，分享前请检查。</p>
+</template>
+<template id="instructionsEn">
+  <h3>1　Choose a direction</h3>
+  <p>The default is English to Chinese. The arrow swaps both documents and the translation direction. Paste Markdown or choose local files. For folders, select a root per language. Relative paths are case sensitive.</p>
+  <h3>2　Check and review</h3>
+  <p>Click Check or press Ctrl / ⌘ + Enter. Select a finding to jump to a line or inspect a folder preview. Recheck after editing. Save a copy of the translation using Download. Export report includes every finding even if a filter is active. Undo can restore the last replacement before you edit.</p>
+  <h3>3　Reduce false alarms</h3>
+  <p>Use matching IDs on headings, such as <code>## Install {#install}</code> and <code>## 安装 {#install}</code>. Section numbers can also help. With no markers, gap placement is approximate.</p>
+  <p>Warnings about missing numbers, links and inline code need review. A translated URL or a change of units may be valid. Matching structure cannot establish semantic completeness.</p>
+  <h3>4　Review suggested edits and changes</h3>
+  <p>Pick two of six languages. English and Chinese have extra negation and condition checks. Set a glossary per direction. Open a suggested edit, compare it, then approve it in the editor and download a copy. Overview imports sync reports and counts. Model review reads a verified CLI report without asking for a key.</p>
+  <h3>5　Update translations</h3>
+  <p>Compare the old and new source against the current translation. Write a draft or import a docpair-delta report. Approve each edit before downloading. Changing an input clears approvals. Check repository-relative paths with git apply --check. Review removals and complex markup separately.</p>
+  <h3>Files and privacy</h3>
+  <p>Select UTF-8 .md, .mdx or .markdown files. Each side can contain up to 500 files or 12 MiB, with up to 1 MiB per file. Use the CLI for larger sets. The page reads files locally and does not upload them, modify them or keep a history after closing. Check paths, headings and terms in exported reports before sharing.</p>
+</template>
+<script src="web/ui.js"></script>
+<script src="src/context.js"></script>
+<script src="src/meaning.js"></script>
+<script src="src/verify-edits.js"></script>
+<script src="src/workspace.js"></script>
+<script src="src/check.js"></script>
+<script src="src/batch.js"></script>
+<script src="web/samples.js"></script>
+<script src="web/desk.js"></script>
+<script src="src/embeddings.js"></script>
+<script src="src/placement.js"></script>
+<script src="src/history.js"></script>
+<script src="src/delta.js"></script>
+<script src="src/patch.js"></script>
+<script src="src/revision.js"></script>
+<script src="web/changes.js"></script>
+<script src="web/app.js"></script>
+</body></html>

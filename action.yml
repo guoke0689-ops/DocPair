@@ -1,0 +1,33 @@
+name: DocPair
+description: Check translation coverage and reviewed file snapshots in one or more documentation projects.
+inputs:
+  source:
+    description: Original file or directory relative to the workspace, required unless config is provided
+    required: false
+  target:
+    description: Translation file or directory relative to the workspace, required unless config is provided
+    required: false
+  from:
+    description: Source language, defaults to en for a single pair
+    required: false
+  to:
+    description: Target language, defaults to zh for English sources and en for Chinese sources
+    required: false
+  glossary:
+    description: Optional glossary JSON for a single language pair
+    required: false
+  config:
+    description: Projects JSON, instead of separate source and target inputs
+    required: false
+  snapshot:
+    description: Optional reviewed content snapshot produced by bin/sync.js snapshot
+    required: false
+  strict:
+    description: Fail on warnings as well as errors
+    default: 'false'
+  baseline:
+    description: Optional path to a previous JSON report relative to the workspace
+    required: false
+runs:
+  using: node24
+  main: bin/action.js

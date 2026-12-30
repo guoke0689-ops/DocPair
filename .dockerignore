@@ -1,0 +1,14 @@
+# Send only the offline CLI and its runtime modules to the builder.
+**
+!LICENSE
+!bin/
+bin/*
+!bin/docpair.js
+!src/
+src/*
+!src/check.js
+!src/meaning.js
+!src/context.js
+!src/batch.js
+!src/workspace.js
+!src/verify-edits.js

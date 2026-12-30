@@ -1,0 +1,48 @@
+{
+  "name": "docpair",
+  "version": "6.0.0",
+  "private": true,
+  "description": "Review translations offline, compare source revisions, and export approved Markdown patches.",
+  "license": "MIT",
+  "main": "src/check.js",
+  "bin": {
+    "docpair": "bin/docpair.js",
+    "docpair-sync": "bin/sync.js",
+    "docpair-semantic": "bin/semantic.js",
+    "docpair-delta": "bin/delta.js",
+    "docpair-local": "bin/local.js",
+    "docpair-patch": "bin/patch.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.js DocPair.html",
+    "eval": "node eval/run.js",
+    "check:docs": "node bin/docpair.js README.md README.zh-CN.md --strict && node bin/docpair.js README.zh-CN.md README.md --from zh --strict",
+    "eval:check": "node eval/run.js --check",
+    "eval:preview": "node eval/model.js",
+    "verify": "npm test && npm run check:docs && npm run eval:check && npm run eval:models && npm run build",
+    "eval:models": "node eval/duel.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "docs",
+    "notices",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "eval",
+    "web",
+    "scripts",
+    "index.html",
+    "action.yml",
+    "editors",
+    "Dockerfile",
+    ".dockerignore",
+    "CONTRIBUTING.md"
+  ]
+}
