@@ -1,0 +1,24 @@
+{
+  "name": "docpair",
+  "displayName": "DocPair",
+  "description": "Check Markdown translations offline. Compare sections, technical details and terminology, then review individual fixes.",
+  "version": "6.0.0",
+  "license": "MIT",
+  "publisher": "docpair-local",
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Linters"],
+  "main": "./extension.js",
+  "extensionKind": ["workspace"],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": true },
+    "virtualWorkspaces": { "supported": false }
+  },
+  "contributes": {
+    "commands": [
+      { "command": "docpair.review", "category": "DocPair", "title": "Review translation pair" },
+      { "command": "docpair.reviewWithGlossary", "category": "DocPair", "title": "Review with glossary" },
+      { "command": "docpair.recheck", "category": "DocPair", "title": "Recheck pair" },
+      { "command": "docpair.clear", "category": "DocPair", "title": "Clear diagnostics" }
+    ]
+  }
+}
