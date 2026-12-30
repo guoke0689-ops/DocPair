@@ -1,0 +1,11 @@
+diff --git a/examples/pr/zh.md b/examples/pr/zh.md
+--- a/examples/pr/zh.md
++++ b/examples/pr/zh.md
+@@ -1,5 +1,5 @@
+ # 共享文件夹
+ 
+-删除共享文件夹。
++请勿删除共享文件夹。
+ 
+-打开“Workspace”查看最近的更改。
++打开“工作区”查看最近的更改。

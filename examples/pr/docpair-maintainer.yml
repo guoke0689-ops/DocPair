@@ -1,0 +1,131 @@
+# Optional manual template for a trusted default branch only. Run once with
+# an empty digest. Review the artifact, then enter its exact digest to opt in.
+name: DocPair maintainer draft
+on:
+  workflow_dispatch:
+    inputs:
+      reviewed_commit:
+        description: Leave blank for preview. Enter the reviewed default-branch commit SHA for a draft.
+        required: false
+        type: string
+        default: ''
+      approved_digest:
+        description: Leave blank for preview. The reviewed SHA-256 authorizes a branch push and draft PR.
+        required: false
+        type: string
+        default: ''
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      github.event.repository.fork == false &&
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch) &&
+      github.triggering_actor == github.actor && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      approved: ${{ steps.build.outputs.approved }}
+      digest: ${{ steps.build.outputs.digest }}
+    steps:
+      - name: Verify the initiating collaborator has the maintain or admin role
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          role="$(gh api "repos/$GITHUB_REPOSITORY/collaborators/$GITHUB_ACTOR/permission" --jq .role_name)"
+          [[ "$role" == maintain || "$role" == admin ]] || exit 1
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Generate a review bundle from the selected default-branch commit
+        id: build
+        shell: bash
+        env:
+          APPROVED: ${{ inputs.approved_digest }}
+          REVIEWED_COMMIT: ${{ inputs.reviewed_commit }}
+        run: |
+          set -euo pipefail
+          folder="$(mktemp -d "$RUNNER_TEMP/docpair.XXXXXXXX")"
+          command=(node tools/docpair/bin/patch.js docs/en/quickstart.md docs/zh-CN/quickstart.md)
+          "${command[@]}" > "$folder/candidate.patch"
+          if [[ ! -s "$folder/candidate.patch" ]]
+          then
+            echo 'No executable DocPair suggestions.'
+            exit 0
+          fi
+          git apply --check --index "$folder/candidate.patch" >/dev/null 2>&1
+          "${command[@]}" --format pr > "$folder/pr-body.md"
+          "${command[@]}" --format json > "$folder/recheck.json"
+          digest="$(sha256sum "$folder/candidate.patch" | cut -d' ' -f1)"
+          printf 'folder=%s\ndigest=%s\n' "$folder" "$digest" >> "$GITHUB_OUTPUT"
+          printf 'Reviewed commit %s\n\nPatch SHA-256 %s\n' "$GITHUB_SHA" "$digest" >> "$GITHUB_STEP_SUMMARY"
+          if [[ -n "$APPROVED" || -n "$REVIEWED_COMMIT" ]]
+          then
+            [[ "$APPROVED" == "$digest" && "$REVIEWED_COMMIT" == "$GITHUB_SHA" ]] || exit 1
+            echo 'approved=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: steps.build.outputs.folder != ''
+        with:
+          name: docpair-${{ github.sha }}-${{ github.run_id }}
+          path: ${{ steps.build.outputs.folder }}
+          retention-days: 3
+          if-no-files-found: error
+
+  draft:
+    needs: preview
+    if: needs.preview.outputs.approved == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: docpair-maintainers
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Rebuild and stage exactly one approved translation
+        shell: bash
+        env:
+          EXPECTED: ${{ needs.preview.outputs.digest }}
+        run: |
+          set -euo pipefail
+          target=docs/zh-CN/quickstart.md
+          command=(node tools/docpair/bin/patch.js docs/en/quickstart.md "$target")
+          patch="$RUNNER_TEMP/candidate.patch"
+          "${command[@]}" > "$patch"
+          [[ "$(sha256sum "$patch" | cut -d' ' -f1)" == "$EXPECTED" ]]
+          "${command[@]}" --format pr > "$RUNNER_TEMP/pr-body.md"
+          git apply --check --index "$patch" >/dev/null 2>&1
+          git apply --index --include="$target" "$patch" >/dev/null 2>&1
+          [[ "$(git diff --cached --name-only)" == "$target" ]]
+          [[ "$(git diff --cached --name-only --diff-filter=M)" == "$target" ]]
+          git diff --cached --check >/dev/null 2>&1
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit --quiet -m 'docs: review Chinese quickstart translation'
+      - name: Push a new branch and open a draft without merging
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.repository.default_branch }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          current="$(gh api "repos/$GITHUB_REPOSITORY/commits/$BASE" --jq .sha)"
+          [[ "$current" == "$GITHUB_SHA" ]] || exit 1
+          branch="docpair/quickstart-$GITHUB_RUN_ID"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin "HEAD:refs/heads/$branch"
+          gh pr create --repo "$GITHUB_REPOSITORY" --draft --base "$BASE" --head "$branch" \
+            --title 'Review Chinese quickstart translation' --body-file "$RUNNER_TEMP/pr-body.md"

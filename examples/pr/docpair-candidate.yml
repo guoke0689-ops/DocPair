@@ -1,0 +1,67 @@
+# Optional template. Install DocPair under tools/docpair/ on the trusted base
+# branch first. Replace the two example documentation paths in both locations.
+name: DocPair translation candidate
+on:
+  pull_request:
+    paths:
+      - docs/en/quickstart.md
+      - docs/zh-CN/quickstart.md
+permissions:
+  contents: read
+jobs:
+  propose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Load trusted tooling from the PR base
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          persist-credentials: false
+      - name: Load proposed documents separately
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: proposed
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Generate and validate a candidate without applying it
+        id: candidate
+        working-directory: proposed
+        shell: bash
+        run: |
+          set -euo pipefail
+          tool="$GITHUB_WORKSPACE/trusted/tools/docpair/bin/patch.js"
+          inputs=(docs/en/quickstart.md docs/zh-CN/quickstart.md)
+          if [[ ! -f "${inputs[0]}" || ! -f "${inputs[1]}" ]]
+          then
+            echo 'Both documents must exist to propose edits.'
+            exit 0
+          fi
+          folder="$(mktemp -d "$RUNNER_TEMP/docpair.XXXXXXXX")"
+          node "$tool" "${inputs[@]}" > "$folder/candidate.patch"
+          if [[ ! -s "$folder/candidate.patch" ]]
+          then
+            echo 'No executable DocPair suggestions.'
+            exit 0
+          fi
+          if ! git apply --check --index "$folder/candidate.patch" >/dev/null 2>&1
+          then
+            echo 'The proposed patch does not apply cleanly.'
+            exit 1
+          fi
+          node "$tool" "${inputs[@]}" --format pr > "$folder/pr-body.md"
+          node "$tool" "${inputs[@]}" --format json > "$folder/recheck.json"
+          printf 'folder=%s\n' "$folder" >> "$GITHUB_OUTPUT"
+      - name: Upload the proposal for human review
+        if: steps.candidate.outputs.folder != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: docpair-${{ github.event.pull_request.head.sha }}
+          path: ${{ steps.candidate.outputs.folder }}
+          if-no-files-found: error
+          retention-days: 3
