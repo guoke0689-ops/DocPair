@@ -1,0 +1,21 @@
+DocPair optional local embedding build
+
+The lightweight application and source archive do not include third-party model weights.
+The optional enhanced application includes these separately licensed assets.
+
+paraphrase-multilingual-MiniLM-L12-v2, sentence-transformers contributors
+https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+Apache License 2.0 (see Apache-2.0.txt).
+Quantized ONNX conversion and tokenizer, Xenova
+https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2/tree/2c4055b12046f11709e9df2c122e59ffbdc2f900
+The original exported model and tokenizer bytes are unmodified.
+The DocPair Unigram segmentation and mean-pooling implementation is separate.
+
+ONNX Runtime Web 1.22.0
+Copyright (c) Microsoft Corporation. MIT License.
+https://github.com/microsoft/onnxruntime/tree/v1.22.0
+See ORT-LICENSE.txt and ORT-ThirdPartyNotices.txt.
+The two JavaScript modules and WebAssembly binary are unmodified.
+
+The application stores these resources as Base64 in the offline HTML file.
+All five content digests are listed in src/embeddings.js.
